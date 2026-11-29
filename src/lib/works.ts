@@ -9,6 +9,10 @@ export function workUrl(id: string) {
   return `/works/${id.split('/').map(encodeURIComponent).join('/')}/`;
 }
 
+export function workPortalUrl(id: string) {
+  return workUrl(id === 'chaos-head' ? 'chaos-head-noah' : id);
+}
+
 export async function mainWorks(): Promise<CollectionEntry<'works'>[]> {
   return (await publishedWorks()).filter(work => !work.data.parent);
 }

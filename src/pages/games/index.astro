@@ -17,7 +17,6 @@ const games = await publishedGames();
     return <article id={game.id} class="entry-card entry-with-cover" data-entry data-kind={game.data.kind} data-resource-status={game.data.resourceStatus} data-series-list={JSON.stringify([work.data.name])} data-search={[game.data.name, work.data.name, work.data.title].join(' ').toLocaleLowerCase('zh-CN')}><EntryCover cover={game.data.cover} title={game.data.name} /><div class="entry-content"><h3><a href={workUrl(game.id)}>{game.data.name}</a></h3>{game.data.resourceStatus && <p>资源情况：<span class="tag">{game.data.resourceStatus}</span></p>}<p class="entry-meta"><time datetime={game.data.released}>{game.data.released}</time> · {game.data.kind} · <a href={workUrl(work.id)}>{work.data.title}</a></p></div></article>;
   })}</div>
   <p id="empty-state" class="notice" hidden>没有匹配的游戏。请调整筛选条件。</p>
-  <p class="muted">录入方式见 <a href="/contribute/">编写指南</a>。</p>
   <script>
     import { initEntryFilters } from '../../scripts/filters';
     initEntryFilters('type', true);

@@ -55,7 +55,23 @@ input, select { min-width: 0; width: 100%; }
 input::placeholder { color: var(--muted); }
 button { cursor: pointer; white-space: nowrap; }
 button:hover { background: var(--hover); }
-.wiki-content { background: var(--panel); padding: 25px 30px 36px; min-height: 620px; }
+.wiki-content {
+  color-scheme: light;
+  --panel: #a2cdf8;
+  --surface: #b9dcff;
+  --control: #dceeff;
+  --hover: #c7e3ff;
+  --line: #6385a8;
+  --text: #152e47;
+  --muted: #344f6b;
+  --link: #074b88;
+  --accent: #164f85;
+  --warning: #684000;
+  color: var(--text);
+  background: var(--panel);
+  padding: 25px 30px 36px;
+  min-height: 620px;
+}
 .page-heading { margin-bottom: 24px; }
 .page-heading > p { font-size: .9rem; }
 .page-origin { color: var(--muted); font-size: .78rem; margin-bottom: 18px; }
@@ -85,7 +101,6 @@ button:hover { background: var(--hover); }
 .category-links span { color: var(--muted); font-size: .86rem; }
 .recent-list { list-style: none; padding: 0; }
 .recent-list li { display: flex; flex-wrap: wrap; gap: 5px 16px; margin-block: 8px; }
-.recent-list time { color: var(--muted); font-size: .85rem; }
 .site-footer { font-size: .75rem; color: var(--muted); padding: 22px 0 30px; }
 .site-footer p { margin-bottom: 8px; }
 .filters { display: flex; flex-wrap: wrap; gap: 14px; padding: 14px; border: 1px solid var(--line); margin: 20px 0; background: var(--surface); }

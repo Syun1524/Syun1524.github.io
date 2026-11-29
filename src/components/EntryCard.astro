@@ -7,5 +7,5 @@ const { entry } = Astro.props;
 <article class="entry-card">
   <h3><a href={entryUrl(entry.id)}>{entry.data.title}</a><span class:list={{ 'spoiler-label': entry.data.spoiler }}>{entry.data.spoiler ? '含剧透' : '无剧透'}</span></h3>
   <p>{entry.data.description}</p>
-  <div class="entry-meta"><span>{entry.data.category}</span> · <span>{entry.data.series}</span> · <time datetime={entry.data.updated}>{entry.data.updated}</time></div>
+  <div class="entry-meta"><span>{entry.data.category}</span> · <span>{entry.data.series}</span></div>
 </article>
