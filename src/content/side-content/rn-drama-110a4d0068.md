@@ -1,16 +1,19 @@
 ---
-title: "Before ep.01 伊禮商店のとある1日"
+title: "Before ep.01 伊礼商店的一天"
 originalTitle: "Before ep.01 伊禮商店のとある1日"
-description: "介绍待补充；暂以日文原名收录。"
+description: "动画第一卷收录广播剧，讲述故事开始前伊礼商店的日常一天。"
 series: ["ROBOTICS;NOTES"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 scriptwriters: []
 released: "2013-01-23"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "B站熟肉"
+    url: "https://www.bilibili.com/video/BV1QEdABAEiZ/"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/cd-sa.html"
@@ -26,10 +29,6 @@ draft: false
 
 - 收录载体：Robotics;Notes（アニメDVD/BD） ①
 
-### 收录名称
-
-- Before ep\.01 伊禮商店のとある1日
-
 ## 内容介绍
 
-待补充。
+动画第一卷收录广播剧，讲述故事开始前伊礼商店的日常一天。广播剧内容本身是轻松有趣的，但在读完整个故事之后再回来看这日常的故事，不由得令人感叹“当时只道是寻常”啊。

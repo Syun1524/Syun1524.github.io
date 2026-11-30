@@ -1,7 +1,7 @@
 ---
-title: "未来人は2人いる？"
+title: "未来人有2人？"
 originalTitle: "未来人は2人いる？"
-description: "介绍待补充；暂以日文原名收录。"
+description: "介绍待补充"
 series: ["STEINS;GATE"]
 type: "小说"
 resourceStatus: ""

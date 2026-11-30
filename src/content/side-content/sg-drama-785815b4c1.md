@@ -1,16 +1,19 @@
 ---
 title: "尊尚親愛のハシダファミリア"
 originalTitle: "尊尚親愛のハシダファミリア"
-description: "介绍待补充；暂以日文原名收录。"
+description: "桥田家庭广播剧三部曲的第一部，描写铃羽两岁时的家庭日常。"
 series: ["STEINS;GATE"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 scriptwriters: []
 released: "2017-12-29"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "尊尚亲爱的桥田家（中文字幕合集）"
+    url: "https://www.bilibili.com/video/BV1Hs411E76y/"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/cd-sg.html"

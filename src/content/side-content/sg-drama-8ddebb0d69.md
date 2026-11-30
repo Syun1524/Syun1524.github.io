@@ -1,16 +1,19 @@
 ---
 title: "九夏三伏のハシダコミマ"
 originalTitle: "九夏三伏のハシダコミマ"
-description: "介绍待补充；暂以日文原名收录。"
+description: "桥田家庭广播剧三部曲的第三部，描写铃羽十二岁时与家人的日常。"
 series: ["STEINS;GATE"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 scriptwriters: []
 released: "2018-08-10"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "九夏三伏的桥田漫谈（中文字幕合集）"
+    url: "https://www.bilibili.com/video/BV1ub411i7uh/"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/cd-sg.html"

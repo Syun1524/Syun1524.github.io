@@ -1,10 +1,10 @@
 ---
 title: "STEINS;GATE 線形拘束のモザイシズム"
 originalTitle: "STEINS;GATE 線形拘束のモザイシズム"
-description: "介绍待补充；暂以日文原名收录。"
+description: "海法纪光创作的《STEINS;GATE》小说《线形拘束的镶嵌性》。"
 series: ["STEINS;GATE"]
 type: "小说"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: ["海法 紀光"]
 released: "2014-04-10"

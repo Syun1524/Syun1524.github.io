@@ -1,16 +1,19 @@
 ---
 title: "混合焙煎のエンカウンター"
 originalTitle: "混合焙煎のエンカウンター"
-description: "介绍待补充；暂以日文原名收录。"
+description: "Lab聚会之后，冈部与真帆回忆红莉栖的往事，也描写枫与吹雪的互动。"
 series: ["STEINS;GATE"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 scriptwriters: []
 released: "2018-06-27"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "混合焙煎的邂逅（中文字幕合集）"
+    url: "https://www.bilibili.com/video/BV1Ss411F7A6/"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/cd-sg.html"

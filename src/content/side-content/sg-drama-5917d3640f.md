@@ -1,16 +1,22 @@
 ---
 title: "黎明のライア"
 originalTitle: "黎明のライア"
-description: "介绍待补充；暂以日文原名收录。"
+description: "以冈部伦太郎独白为内容的广播剧，收录于《STEINS;GATE 0》片尾曲相关唱片。"
 series: ["STEINS;GATE"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 scriptwriters: []
 released: "2015-11-25"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "黎明的天琴座（中文字幕）"
+    url: "https://www.bilibili.com/video/BV1Jp411o7Wz/"
+    kind: "中文资源"
+  - label: "黎明的天琴座（补档版本）"
+    url: "https://www.bilibili.com/video/BV1vZ4y1s7kh/"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/cd-sg.html"

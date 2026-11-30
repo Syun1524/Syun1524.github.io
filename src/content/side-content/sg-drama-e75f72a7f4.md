@@ -1,16 +1,19 @@
 ---
 title: "混沌必至のプレゼンテーション"
 originalTitle: "混沌必至のプレゼンテーション"
-description: "介绍待补充；暂以日文原名收录。"
+description: "Lab成员讨论电影构思，并共同创作剧本的广播剧。"
 series: ["STEINS;GATE"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 scriptwriters: []
 released: "2012-02-22"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "混沌的必然演示（中文字幕合集）"
+    url: "https://www.bilibili.com/video/BV11x411N721/"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/cd-sg.html"

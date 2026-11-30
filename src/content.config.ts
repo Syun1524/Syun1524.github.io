@@ -1,7 +1,7 @@
 import { defineCollection, reference } from 'astro:content';
 import { z } from 'astro/zod';
 import { glob, file } from 'astro/loaders';
-import { gameKinds, linkKinds, resourceStatuses, sideContentTypes } from './lib/catalog';
+import { gameKinds, linkKinds, resourceStatuses, sideContentLinkKinds, sideContentTypes } from './lib/catalog';
 
 const date = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, '日期格式应为 YYYY-MM-DD');
 const coverPath = z.string().regex(/^\/(?!\/)/, '封面应为 public 下的根路径，如 /images/example.jpg');
@@ -61,7 +61,7 @@ const sideContent = defineCollection({
     prerequisites: z.array(z.string().min(1)).default([]),
     chineseStatus: z.enum(['待核实', '官方中文', '有民间译本', '暂无已知中文']).default('待核实'),
     sources: z.array(resourceLink).default([]),
-    links: z.array(resourceLink).default([]),
+    links: z.array(resourceLink.extend({ kind: z.enum(sideContentLinkKinds) })).default([]),
     tags: z.array(z.string()).default([]),
     updated: date,
     spoiler: z.boolean().default(false),

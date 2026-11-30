@@ -1,10 +1,10 @@
 ---
-title: "Delusion of Zero CHAOS;HEAD プレリュード小説"
+title: "零之妄想 CHAOS;HEAD 前日谈小说"
 originalTitle: "Delusion of Zero CHAOS;HEAD プレリュード小説"
-description: "介绍待补充；暂以日文原名收录。"
+description: "将军的独白，前日谈"
 series: ["CHAOS;HEAD"]
 type: "小说"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: ["林 直孝"]
 released: "2009-08-05"

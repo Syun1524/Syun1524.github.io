@@ -1,16 +1,19 @@
 ---
 title: "STEINS;GATE 円環連鎖のウロボロス ②"
 originalTitle: "STEINS;GATE 円環連鎖のウロボロス ②"
-description: "介绍待补充；暂以日文原名收录。"
+description: "海羽超史郎创作的本篇改编小说第二卷；情节与世界设定和游戏有所不同。"
 series: ["STEINS;GATE"]
 type: "小说"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: ["海羽 超史郎"]
 released: "2011-03-19"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "圆环连锁的衔尾蛇第二卷（天光逸译文）"
+    url: "https://tieba.baidu.com/p/10980201624?fr=frs"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/novel-sg.html"

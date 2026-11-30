@@ -1,16 +1,19 @@
 ---
-title: "神代フラウの、とある一日"
+title: "神代芙劳的一天"
 originalTitle: "神代フラウの、とある一日"
-description: "介绍待补充；暂以日文原名收录。"
+description: "搞笑向"
 series: ["ROBOTICS;NOTES"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
-scriptwriters: []
+scriptwriters: ["林直孝"]
 released: "2012-07-12"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "B站熟肉"
+    url: "https://www.bilibili.com/video/BV1UU4y1x7Vm"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/cd-sa.html"
@@ -25,11 +28,3 @@ draft: false
 ## 条目信息
 
 - 收录载体：コンプティーク 2012年8月号
-
-### 收录名称
-
-- 神代フラウの、とある一日
-
-## 内容介绍
-
-待补充。

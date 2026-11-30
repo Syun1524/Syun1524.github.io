@@ -1,12 +1,12 @@
 ---
-title: "こずぴぃのお部屋なのら☆ミ"
+title: "梢梢的房间的啦☆ミ"
 originalTitle: "こずぴぃのお部屋なのら☆ミ"
-description: "介绍待补充；暂以日文原名收录。"
+description: "人物博客"
 series: ["CHAOS;HEAD"]
 type: "小说"
 resourceStatus: ""
 cover: ""
-authors: []
+authors: ["林直孝"]
 released: "2008-12-11"
 prerequisites: []
 chineseStatus: "待核实"

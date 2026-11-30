@@ -1,16 +1,19 @@
 ---
-title: "修正不能のプレリュード"
+title: "无法修正的前言"
 originalTitle: "修正不能のプレリュード"
-description: "介绍待补充；暂以日文原名收录。"
+description: "衔尾蛇前日谈"
 series: ["STEINS;GATE"]
 type: "小说"
-resourceStatus: ""
+resourceStatus: "有原版"
 cover: ""
 authors: ["海羽 超史郎"]
 released: "2010-07-20"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "N.R.W.收录"
+    url: "https://nrw.nobody.jp/sa/syuusei.html"
+    kind: "其他资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/novel-sg.html"
@@ -26,9 +29,6 @@ draft: false
 
 - 收录载体：ドラゴンマガジンH22年9月号
 
-### 收录名称
-
-- 修正不能のプレリュード
 
 ## 内容介绍
 

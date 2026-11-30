@@ -1,11 +1,14 @@
 ---
 name: "STEINS;GATE ELITE"
-title: "STEINS;GATE ELITE"
-description: "作品简介、版本说明与网络资源待补充。"
+title: "命运石之门：精英"
+description: "动画素材重制冷饭，删减剧情，价格贵，不推荐"
 parent: steins-gate
 platforms: []
 languages: []
-links: []
+links:
+  - label: "Steam"
+    url: "https://store.steampowered.com/app/819030/STEINSGATE_ELITE/"
+    kind: "购买"
 updated: "2026-11-26"
 draft: false
 ---

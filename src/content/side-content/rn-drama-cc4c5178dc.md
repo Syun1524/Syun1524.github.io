@@ -1,16 +1,19 @@
 ---
-title: "ロボ部の日常"
+title: "机器人社的日常"
 originalTitle: "ロボ部の日常"
-description: "介绍待补充；暂以日文原名收录。"
+description: "搞笑向"
 series: ["ROBOTICS;NOTES"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 scriptwriters: []
 released: "2012-06-30"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "B站熟肉"
+    url: "https://www.bilibili.com/video/BV12i5R6TEm6/"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/cd-sa.html"
@@ -26,10 +29,6 @@ draft: false
 
 - 收录载体：ジャイアニズム Vol\.3
 
-### 收录名称
-
-- ロボ部の日常
-
 ## 内容介绍
 
-待补充。
+讲述机器人社为了完成训导主任下达的一个任务而闹出的笑话。

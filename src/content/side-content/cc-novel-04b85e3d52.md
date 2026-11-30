@@ -1,10 +1,10 @@
 ---
-title: "CHAOS;CHILD とある情弱の記録"
+title: "CHAOS;CHILD 某情弱的记录"
 originalTitle: "CHAOS;CHILD とある情弱の記録"
-description: "介绍待补充；暂以日文原名收录。"
+description: "本篇故事的其他视角"
 series: ["CHAOS;CHILD"]
 type: "小说"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: ["藤井 三打"]
 released: "2015-12-10"

@@ -6,7 +6,7 @@ interface Props { title: string; description?: string }
 const { title, description = '科学ADV中文资料站：系列作品简介、游戏获取渠道，以及非游戏衍生内容目录。' } = Astro.props;
 const path = Astro.url.pathname;
 const works = await mainWorks();
-const links = [ ['/', '首页'], ['/works/', '作品导航'], ['/games/', '游戏发行列表'], ['/side-content/', '衍生目录'] ];
+const links = [ ['/', '首页'], ['/games/', '游戏发行列表'], ['/side-content/', '衍生目录'] ];
 const searchArticles = path.startsWith('/wiki/');
 const searchLabel = searchArticles ? '搜索资料文章' : '搜索衍生内容';
 ---
@@ -33,7 +33,7 @@ const searchLabel = searchArticles ? '搜索资料文章' : '搜索衍生内容'
       </aside>
       <div class="wiki-main">
         <header class="wiki-tools">
-          <nav class="page-tabs" aria-label="页面导航"><a href="/works/">作品导航</a><a href="/games/">游戏发行列表</a><a href="/side-content/">衍生目录</a><span class="selected-tab">阅读</span></nav>
+          <nav class="page-tabs" aria-label="页面导航"><a href="/games/">游戏发行列表</a><a href="/side-content/">衍生目录</a><span class="selected-tab">阅读</span></nav>
           <form class="site-search" action={searchArticles ? '/wiki/' : '/side-content/'} method="get" role="search"><label class="sr-only" for="site-search">{searchLabel}</label><input id="site-search" name="q" type="search" placeholder={searchLabel} /><button type="submit">搜索</button></form>
         </header>
         <main id="main" class="wiki-content"><slot /></main>

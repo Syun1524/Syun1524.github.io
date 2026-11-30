@@ -1,10 +1,10 @@
 ---
-title: "Robotics;Notes 瀬乃宮みさ希の未発表手記"
+title: "Robotics;Notes 濑乃宫美纱希的未发表手记"
 originalTitle: "Robotics;Notes 瀬乃宮みさ希の未発表手記"
-description: "介绍待补充；暂以日文原名收录。"
+description: "小说的漫画化，价值似乎不大"
 series: ["ROBOTICS;NOTES"]
 type: "漫画"
-resourceStatus: ""
+resourceStatus: "有原版"
 cover: ""
 authors: ["華尾 ス太郎"]
 released: "2013-08-27"

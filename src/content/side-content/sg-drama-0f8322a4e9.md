@@ -1,16 +1,19 @@
 ---
 title: "自由粒子のランナウェイ"
 originalTitle: "自由粒子のランナウェイ"
-description: "介绍待补充；暂以日文原名收录。"
+description: "来自2036年的篝回到2011年的Lab，描写她与Lab成员相处的故事。"
 series: ["STEINS;GATE"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 scriptwriters: []
 released: "2018-08-24"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "自由粒子的逃逸（中文字幕合集）"
+    url: "https://www.bilibili.com/video/BV1zW411y7ya/"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/cd-sg.html"

@@ -1,10 +1,10 @@
 ---
-title: "Robotics;Notes ドリームシーカー ②"
+title: "Robotics;Notes Dream Seeker ②"
 originalTitle: "Robotics;Notes ドリームシーカー ②"
-description: "介绍待补充；暂以日文原名收录。"
+description: "主线的前面几章的改编，秋穗视角"
 series: ["ROBOTICS;NOTES"]
 type: "漫画"
-resourceStatus: ""
+resourceStatus: "有原版"
 cover: ""
 authors: ["知乃 綴"]
 released: "2013-09-21"

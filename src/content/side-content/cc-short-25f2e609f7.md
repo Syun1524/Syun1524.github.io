@@ -1,5 +1,5 @@
 ---
-title: "｢CHAOS;CHILD｣TVアニメ連動サイドストーリー カオスチャイルドな日々と人々"
+title: "｢CHAOS;CHILD｣动画联动Side Story カオスチャイルドな日々と人々"
 originalTitle: "｢CHAOS;CHILD｣TVアニメ連動サイドストーリー カオスチャイルドな日々と人々"
 description: "介绍待补充；暂以日文原名收录。"
 series: ["CHAOS;CHILD"]
@@ -10,7 +10,10 @@ authors: ["林 直孝"]
 released: "2017-01-12"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "memoru012345贴吧发布页"
+    url: "https://tieba.baidu.com/p/4936757071"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/novel-sa.html"

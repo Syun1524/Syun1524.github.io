@@ -4,7 +4,7 @@ originalTitle: "Robotics;Notes ①キルバラッド・アノテーション"
 description: "介绍待补充；暂以日文原名收录。"
 series: ["ROBOTICS;NOTES"]
 type: "小说"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: ["岩佐 まもる"]
 released: "2012-09-29"

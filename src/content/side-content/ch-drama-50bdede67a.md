@@ -1,16 +1,19 @@
 ---
-title: "妄想ボイス（西條七海 編）"
+title: "妄想之声（西条七海篇）"
 originalTitle: "妄想ボイス（西條七海 編）"
 description: "介绍待补充；暂以日文原名收录。"
 series: ["CHAOS;HEAD"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 scriptwriters: []
 released: "2008-12-24"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "B站熟肉"
+    url: "https://www.bilibili.com/video/BV1Ri4y1G7tr/"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/cd-sa.html"

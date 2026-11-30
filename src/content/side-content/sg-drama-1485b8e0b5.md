@@ -1,16 +1,19 @@
 ---
 title: "饗宴のワルキューレ"
 originalTitle: "饗宴のワルキューレ"
-description: "介绍待补充；暂以日文原名收录。"
+description: "描写真由理与铃羽离开后的β世界线，讲述抵抗组织瓦尔基里成立前的Lab成员。"
 series: ["STEINS;GATE"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 scriptwriters: []
 released: "2018-11-28"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "飨宴的瓦尔基里（中文字幕合集）"
+    url: "https://www.bilibili.com/video/BV1Dt41187K7/"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/cd-sg.html"

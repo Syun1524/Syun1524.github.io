@@ -4,7 +4,7 @@ originalTitle: "Robotics;Notes①"
 description: "介绍待补充；暂以日文原名收录。"
 series: ["ROBOTICS;NOTES"]
 type: "小说"
-resourceStatus: ""
+resourceStatus: "有原版"
 cover: ""
 authors: ["長野 一郎"]
 released: "2012-10-20"

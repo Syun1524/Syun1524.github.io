@@ -4,7 +4,7 @@ originalTitle: "如月千早×牧瀬紅莉栖 突撃インタビュー"
 description: "介绍待补充；暂以日文原名收录。"
 series: ["STEINS;GATE"]
 type: "小说"
-resourceStatus: ""
+resourceStatus: "有原版"
 cover: ""
 authors: []
 released: "2011-06-30"

@@ -1,16 +1,19 @@
 ---
-title: "五月雨のラメント"
+title: "五月雨的挽歌"
 originalTitle: "五月雨のラメント"
-description: "介绍待补充；暂以日文原名收录。"
+description: "描写未来β世界线的短篇小说，收录于《STEINS;GATE 0》动画BD全卷购买特典册。"
 series: ["STEINS;GATE"]
 type: "小说"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: ["安本 亨"]
 released: "2019-03-22"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "五月雨的挽歌（中文译文）"
+    url: "https://www.bilibili.com/opus/947055999785631752/"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/novel-sg.html"

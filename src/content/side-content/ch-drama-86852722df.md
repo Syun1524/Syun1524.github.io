@@ -4,7 +4,7 @@ originalTitle: "CHAOS;HEAD -The parallel bootleg-"
 description: "介绍待补充；暂以日文原名收录。"
 series: ["CHAOS;HEAD"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "有原版"
 cover: ""
 scriptwriters: []
 released: "2008-12-03"

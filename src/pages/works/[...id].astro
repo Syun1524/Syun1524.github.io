@@ -18,10 +18,9 @@ if (entry.data.parent && (!parent || parent.data.draft || parent.data.parent)) {
 }
 ---
 <Base title={entry.data.name} description={entry.data.description}>
-  <div class="breadcrumb"><a href="/works/">作品导航</a><span>/</span>{parent && <><a href={workUrl(parent.id)}>{parent.data.title}</a><span>/</span></>}<span>{entry.data.title}</span></div>
-  <header class="article-heading entry-summary"><EntryCover cover={cover} title={entry.data.name} /><div><h1>{entry.data.name}</h1><p>{entry.data.title}</p><p class="page-origin">来自科学ADV中文资料站</p><p>{entry.data.description}</p></div></header>
+  <div class="breadcrumb"><a href="/">首页</a><span>/</span>{parent && <><a href={workUrl(parent.id)}>{parent.data.title}</a><span>/</span></>}<span>{entry.data.title}</span></div>
+  <header class="article-heading entry-summary"><EntryCover cover={cover} title={entry.data.name} /><div><h1>{entry.data.name}</h1><p>{entry.data.title}</p><p class="page-origin">来自科学ADV中文资料站</p>{game && <p>发行日期：<time datetime={game.data.released}>{game.data.released}</time></p>}<p>{entry.data.description}</p></div></header>
   <div class="catalog-jump"><a href="#introduction">作品介绍</a> · <a href="#get">获取方式</a></div>
-  {parent && <p>本游戏归属 <a href={workUrl(parent.id)}>{parent.data.name}</a>。</p>}
   <section id="introduction" class="prose"><Content /></section>
   <section id="get" class="wiki-section"><h2>游戏与作品获取方式</h2><dl class="catalog-meta"><dt>平台</dt><dd>{entry.data.platforms.length ? entry.data.platforms.join('、') : '待补充'}</dd><dt>语言</dt><dd>{entry.data.languages.length ? entry.data.languages.join('、') : '待补充'}</dd></dl><ResourceLinks links={entry.data.links} emptyText="网络资源待补充。" /></section>
 </Base>

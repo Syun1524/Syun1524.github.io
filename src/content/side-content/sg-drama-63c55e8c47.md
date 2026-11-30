@@ -1,16 +1,19 @@
 ---
 title: "意材言外のフラクタル"
 originalTitle: "意材言外のフラクタル"
-description: "介绍待补充；暂以日文原名收录。"
+description: "以琉华跟踪父亲与萌郁为起点的日常广播剧，收录于剧场版BD的早期预约特典。"
 series: ["STEINS;GATE"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 scriptwriters: []
 released: "2013-12-13"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "【非实在汉化组】STEINS;GATE Dramacd 命运石之门广播剧意材言外的分形几何"
+    url: "https://www.bilibili.com/video/BV1UA411w7NJ/"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/cd-sg.html"

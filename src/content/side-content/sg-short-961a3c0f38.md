@@ -1,16 +1,20 @@
 ---
-title: "カオスヘッド＆シュタインズ・ゲート 科学アドベンチャーシリーズ マニアックス"
-originalTitle: "カオスヘッド＆シュタインズ・ゲート 科学アドベンチャーシリーズ マニアックス"
-description: "介绍待补充；暂以日文原名收录。"
+title: "灾厄降临的假日"
+originalTitle: "STEINS;GATE Official After Story 災厄降誕のホーリー・デイ"
+description: "SG线后日谈，描写红莉栖返美后冈部的日常，以及与天王寺绹有关的一段插曲。"
 series: ["STEINS;GATE"]
 type: "小说"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: ["谷崎 央佳"]
 released: "2010-12-17"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "灾厄降临的假日（qoohb译文）"
+    url: "https://tieba.baidu.com/p/1107099604"
+    kind: "中文资源"
+    note: "对应本条目收录的短篇小说；不是整本资料书的汉化。"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/novel-sg.html"

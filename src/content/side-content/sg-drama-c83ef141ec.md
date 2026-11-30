@@ -1,16 +1,19 @@
 ---
 title: "赤面必至のゴシップ"
 originalTitle: "赤面必至のゴシップ"
-description: "介绍待补充；暂以日文原名收录。"
+description: "红莉栖好奇桶子与由季的关系，菲利斯则借机调侃，展开一段Lab日常故事。"
 series: ["STEINS;GATE"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 scriptwriters: []
 released: "2013-04-10"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "让人面红耳赤的流言（中文字幕）"
+    url: "https://www.bilibili.com/video/BV14s411U7Lh/"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/cd-sg.html"

@@ -1,10 +1,10 @@
 ---
-title: "混沌の扉～あるいはギガロマニアックス的シュタインズゲートの選択？～"
+title: "混沌之门～或是Gigalomaniacs的命运石之门的选择？～"
 originalTitle: "混沌の扉～あるいはギガロマニアックス的シュタインズゲートの選択？～"
-description: "介绍待补充；暂以日文原名收录。"
+description: "濑名和冈伦偶遇的故事"
 series: ["CHAOS;HEAD","STEINS;GATE"]
 type: "小说"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: ["林 直孝"]
 released: "2009-09-30"

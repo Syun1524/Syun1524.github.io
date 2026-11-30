@@ -1,16 +1,19 @@
 ---
-title: "逸した常軌の狭間にある道は"
+title: "逸出的常轨夹缝之间的某条道路"
 originalTitle: "逸した常軌の狭間にある道は"
 description: "介绍待补充；暂以日文原名收录。"
 series: ["CHAOS;CHILD"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 scriptwriters: []
 released: "2016-12-29"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "B站熟肉"
+    url: "https://www.bilibili.com/video/BV1Qs411a7Up/"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/cd-sa.html"

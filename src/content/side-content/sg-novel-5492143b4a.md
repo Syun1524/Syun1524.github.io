@@ -1,16 +1,19 @@
 ---
 title: "STEINS;GATE 閉時曲線のエピグラフ"
 originalTitle: "STEINS;GATE 閉時曲線のエピグラフ"
-description: "介绍待补充；暂以日文原名收录。"
+description: "β世界线的官方外传小说，以比屋定真帆为中心，描写冈部放弃拯救红莉栖之后的故事。"
 series: ["STEINS;GATE"]
 type: "小说"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: ["たきもと まさし"]
 released: "2012-08-10"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "闭时曲线的碑文（莉莉dynasty译文）"
+    url: "https://tieba.baidu.com/p/1897456998"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/novel-sg.html"

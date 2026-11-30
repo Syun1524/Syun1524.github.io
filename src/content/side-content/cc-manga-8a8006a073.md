@@ -1,10 +1,10 @@
 ---
 title: "Chaos;Child ～Children's Collapse～ ①"
 originalTitle: "Chaos;Child ～Children's Collapse～ ①"
-description: "介绍待补充；暂以日文原名收录。"
+description: "前日谈，久野里在美国的故事，助手大活跃"
 series: ["CHAOS;CHILD"]
 type: "漫画"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: ["園心 ふつう"]
 released: "2017-01-27"

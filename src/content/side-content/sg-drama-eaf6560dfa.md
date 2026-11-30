@@ -1,10 +1,10 @@
 ---
-title: "カウントダウンボイス"
+title: "剧场版倒计时语音"
 originalTitle: "カウントダウンボイス"
 description: "介绍待补充；暂以日文原名收录。"
 series: ["STEINS;GATE"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "有原版"
 cover: ""
 scriptwriters: []
 released: "2013-12-13"

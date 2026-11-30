@@ -4,13 +4,16 @@ originalTitle: "世界って孤独なんだよね"
 description: "介绍待补充；暂以日文原名收录。"
 series: ["OCCULTIC;NINE"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 scriptwriters: []
 released: "2017-11-09"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "B站熟肉"
+    url: "https://www.bilibili.com/video/BV1Wx41177AT/"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/cd-sa.html"

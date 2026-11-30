@@ -1,11 +1,20 @@
 ---
 name: "STEINS;GATE 線形拘束のフェノグラム"
-title: "线形拘束的表征图"
-description: "作品简介、版本说明与网络资源待补充。"
+title: "线性约束的表征图"
+description: "各角色的个人篇章合集"
 parent: steins-gate
-platforms: []
+platforms: ["Xbox 360","PS3","PSV","Steam","Switch"]
 languages: []
-links: []
+links:
+  - label: "Steam"
+    url: "https://store.steampowered.com/app/930910/STEINSGATE_Linear_Bounded_Phenogram/"
+    kind: "购买"
+  - label: "补丁发布页"
+    url: "https://tieba.baidu.com/p/6588507206"
+    kind: "补丁"
+  - label: "补丁Github下载"
+    url: "https://github.com/fengberd/MagesTools/releases/tag/v1.1.1.0"
+    kind: "补丁"
 updated: "2026-11-26"
 draft: false
 ---
@@ -16,4 +25,4 @@ draft: false
 
 ## 版本说明与阅读建议
 
-待补充。
+小绹线最好推完RN后再游玩。

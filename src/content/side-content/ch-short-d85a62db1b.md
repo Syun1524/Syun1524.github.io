@@ -1,7 +1,7 @@
 ---
-title: "ガルガリ日記"
+title: "嘎噜嘎哩日记"
 originalTitle: "ガルガリ日記"
-description: "介绍待补充；暂以日文原名收录。"
+description: "人物博客"
 series: ["CHAOS;HEAD"]
 type: "小说"
 resourceStatus: ""

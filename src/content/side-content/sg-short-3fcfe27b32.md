@@ -1,10 +1,10 @@
 ---
-title: "STEINS;GATE The Committee of antimatter（試し読み）"
+title: "STEINS;GATE 反物质委员会（试读）"
 originalTitle: "STEINS;GATE The Committee of antimatter（試し読み）"
-description: "介绍待补充；暂以日文原名收录。"
+description: "原计划sg线官方后续，取消发售"
 series: ["STEINS;GATE"]
 type: "小说"
-resourceStatus: ""
+resourceStatus: "暂无资源"
 cover: ""
 authors: ["海羽 超史郎"]
 released: "2015-01-16"

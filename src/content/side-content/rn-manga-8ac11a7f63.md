@@ -1,10 +1,10 @@
 ---
 title: "Robotics;Notes Side Junna：小さな夏のものがたり ①"
 originalTitle: "Robotics;Notes Side Junna：小さな夏のものがたり ①"
-description: "介绍待补充；暂以日文原名收录。"
+description: "淳和的漫画"
 series: ["ROBOTICS;NOTES"]
 type: "漫画"
-resourceStatus: ""
+resourceStatus: "有原版"
 cover: ""
 authors: ["NB"]
 released: "2012-11-26"

@@ -1,11 +1,14 @@
 ---
 name: "CHAOS;CHILD らぶChu☆Chu!!"
-title: "CHAOS;CHILD らぶChu☆Chu!!"
-description: "作品简介、版本说明与网络资源待补充。"
+title: "混沌之子 爱的亲亲"
+description: "受本篇所限的假糖"
 parent: chaos-child
-platforms: []
-languages: []
-links: []
+platforms: ["PS4","PSV","Switch","impacto"]
+languages: ["日语","汉语"]
+links:
+  - label: "贴吧发布页"
+    url: "https://tieba.baidu.com/p/7297389897"
+    kind: "译者发布"
 updated: "2026-11-26"
 draft: false
 ---

@@ -1,10 +1,10 @@
 ---
 title: "Robotics;Notes ①"
 originalTitle: "Robotics;Notes ①"
-description: "介绍待补充；暂以日文原名收录。"
+description: "主线漫画"
 series: ["ROBOTICS;NOTES"]
 type: "漫画"
-resourceStatus: ""
+resourceStatus: "有原版"
 cover: ""
 authors: ["浅川 圭司"]
 released: "2012-07-10"

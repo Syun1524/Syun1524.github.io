@@ -1,10 +1,10 @@
 ---
 title: "Robotics;Notes REVIVAL LEGACY ③"
 originalTitle: "Robotics;Notes REVIVAL LEGACY ③"
-description: "介绍待补充；暂以日文原名收录。"
+description: "芙劳的漫画"
 series: ["ROBOTICS;NOTES"]
 type: "漫画"
-resourceStatus: ""
+resourceStatus: "有原版"
 cover: ""
 authors: ["シヒラ 竜也"]
 released: "2014-01-17"

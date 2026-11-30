@@ -1,7 +1,7 @@
 ---
 title: "CH_10years_after"
 originalTitle: "CH_10years_after"
-description: "介绍待补充；暂以日文原名收录。"
+description: "2018年林直孝撰写，据说不能当真"
 series: ["CHAOS;HEAD"]
 type: "小说"
 resourceStatus: ""
@@ -25,10 +25,6 @@ draft: false
 ## 条目信息
 
 - 收录载体：10年本。CH
-
-### 收录名称
-
-- CH\_10years\_after
 
 ## 内容介绍
 

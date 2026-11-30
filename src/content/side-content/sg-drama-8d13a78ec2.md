@@ -1,16 +1,22 @@
 ---
 title: "現存在のアポステリオリ"
 originalTitle: "現存在のアポステリオリ"
-description: "介绍待补充；暂以日文原名收录。"
+description: "《负荷领域的既视感》的补充广播剧，围绕STEINS;GATE世界线未来的铃羽与红莉栖展开。"
 series: ["STEINS;GATE"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 scriptwriters: []
 released: "2013-12-13"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "现存在的后验（轻之国度字幕）"
+    url: "https://www.bilibili.com/video/BV19s411o7RD/"
+    kind: "中文资源"
+  - label: "现存在的后验（Grant可视化合集）"
+    url: "https://www.bilibili.com/video/BV1pt411S7Sv/"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/cd-sg.html"

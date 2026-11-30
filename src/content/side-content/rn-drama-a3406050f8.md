@@ -1,16 +1,27 @@
 ---
-title: "冬空のロケット"
+title: "冬穹的火箭"
 originalTitle: "冬空のロケット"
-description: "介绍待补充；暂以日文原名收录。"
+description: "长篇广播剧，非常推荐"
 series: ["ROBOTICS;NOTES"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
-scriptwriters: []
+scriptwriters: ["林直孝"]
 released: "2012-09-26"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "B站Part 1"
+    url: "https://www.bilibili.com/video/BV19f4y1E7Bf"
+    kind: "中文资源"
+
+  - label: "B站Part 2"
+    url: "https://www.bilibili.com/video/BV1Vv411M7fd"
+    kind: "中文资源"
+
+  - label: "B站Final Part"
+    url: "https://www.bilibili.com/video/BV12u9vBrEPU/"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/cd-sa.html"
@@ -28,4 +39,4 @@ draft: false
 
 ## 内容介绍
 
-待补充。
+单独发售的广播剧CD，讲述本篇剧情中发生在12月的一段插曲，海翔制作水火箭的故事，全长1小时。

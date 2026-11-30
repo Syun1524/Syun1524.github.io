@@ -1,16 +1,22 @@
 ---
-title: "STEINS;GATE 4 六分儀のイディオム：前編"
+title: "STEINS;GATE 4 六分仪的习语：前篇"
 originalTitle: "STEINS;GATE 4 六分儀のイディオム：前編"
-description: "介绍待补充；暂以日文原名收录。"
+description: "从铃羽与红莉栖的视角补充本篇故事，主要改写动画版情节，也包含原创内容。"
 series: ["STEINS;GATE"]
 type: "小说"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: ["三輪 清宗"]
 released: "2012-05-01"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "六分仪的习语前篇：铃羽篇"
+    url: "https://www.bilibili.com/opus/957397082975502336"
+    kind: "中文资源"
+  - label: "六分仪的习语前篇：红莉栖篇"
+    url: "https://www.bilibili.com/opus/967836520457175061"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/novel-sg.html"

@@ -1,10 +1,10 @@
 ---
 title: "Robotics;Notes Pleiades Ambition ①"
 originalTitle: "Robotics;Notes Pleiades Ambition ①"
-description: "介绍待补充；暂以日文原名收录。"
+description: "昴的漫画"
 series: ["ROBOTICS;NOTES"]
 type: "漫画"
-resourceStatus: ""
+resourceStatus: "有原版"
 cover: ""
 authors: ["空 十雲"]
 released: "2012-12-22"

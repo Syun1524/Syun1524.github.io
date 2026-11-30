@@ -4,13 +4,16 @@ originalTitle: "間に合わぬ愚者の微睡-fools"
 description: "介绍待补充；暂以日文原名收录。"
 series: ["CHAOS;CHILD"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 scriptwriters: []
 released: "2015-06-25"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "B站熟肉"
+    url: "https://www.bilibili.com/video/BV13s411m7aV/"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/cd-sa.html"
@@ -26,9 +29,6 @@ draft: false
 
 - 收录载体：Chaos;Child（PS3・PS4・VITAの各限定版）
 
-### 收录名称
-
-- 間に合わぬ愚者の微睡\-fools
 
 ## 内容介绍
 

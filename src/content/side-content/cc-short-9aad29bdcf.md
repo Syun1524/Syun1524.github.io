@@ -1,16 +1,19 @@
 ---
-title: "初めてのおでかけ"
+title: "初次的外出"
 originalTitle: "初めてのおでかけ"
-description: "介绍待补充；暂以日文原名收录。"
+description: "久野里和助手外出的短篇故事"
 series: ["CHAOS;CHILD"]
 type: "小说"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: ["梅原 英司"]
 released: "2017-01-27"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "天光逸B站熟肉"
+    url: "https://www.bilibili.com/opus/624259078277896638"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/novel-sa.html"
@@ -27,10 +30,6 @@ draft: false
 - 收录载体：CHAOS;CHILD Children's Collapse①初版特典
 
 - 来源列示的发行编号：ISBN978\-4\-06\-390677\-6
-
-### 收录名称
-
-- 初めてのおでかけ
 
 ## 内容介绍
 

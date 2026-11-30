@@ -1,10 +1,10 @@
 ---
-title: "ハッカーたちのクロストーク"
+title: "黑客们的CrossTalk"
 originalTitle: "ハッカーたちのクロストーク"
-description: "介绍待补充；暂以日文原名收录。"
+description: "助手、桶子、芙劳、步论"
 series: ["ROBOTICS;NOTES","ANONYMOUS;CODE","STEINS;GATE"]
 type: "小说"
-resourceStatus: ""
+resourceStatus: "有原版"
 cover: ""
 authors: []
 released: "2023-01-29"
@@ -29,10 +29,6 @@ draft: false
 ## 条目信息
 
 - 收录载体：ハッカーたちのクロストーク（台本）
-
-### 收录名称
-
-- ハッカーたちのクロストーク
 
 ## 内容介绍
 

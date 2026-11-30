@@ -1,10 +1,10 @@
 ---
-title: "STEINS;GATE ゼロ 盟誓のリナシメント㊦"
+title: "STEINS;GATE 0 盟誓的文艺复兴㊦"
 originalTitle: "STEINS;GATE ゼロ 盟誓のリナシメント㊦"
 description: "介绍待补充；暂以日文原名收录。"
 series: ["STEINS;GATE"]
 type: "小说"
-resourceStatus: ""
+resourceStatus: "暂无资源"
 cover: ""
 authors: ["浜崎 達也"]
 released: "2018-09-01"
@@ -28,4 +28,4 @@ draft: false
 
 ## 内容介绍
 
-待补充。
+天闻角川官方实体中文，网络无资源。

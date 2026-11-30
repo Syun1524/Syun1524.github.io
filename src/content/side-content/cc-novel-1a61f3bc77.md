@@ -1,10 +1,10 @@
 ---
 title: "Chaos;Child -Children's Revive-"
 originalTitle: "Chaos;Child -Children's Revive-"
-description: "介绍待补充；暂以日文原名收录。"
+description: "后日谈，推荐"
 series: ["CHAOS;CHILD"]
 type: "小说"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: ["梅原 英司"]
 released: "2017-03-31"

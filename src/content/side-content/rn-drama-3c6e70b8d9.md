@@ -1,16 +1,19 @@
 ---
-title: "Side ep. 僕らの新年"
+title: "Side ep. 我们的新年"
 originalTitle: "Side ep. 僕らの新年"
-description: "介绍待补充；暂以日文原名收录。"
+description: "动画第七卷收录广播剧，内容为机器人社2020年新年参拜的故事。"
 series: ["ROBOTICS;NOTES"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 scriptwriters: []
 released: "2013-07-24"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "B站熟肉"
+    url: "https://www.bilibili.com/video/BV1iqvHBgEKG/"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/cd-sa.html"
@@ -26,10 +29,7 @@ draft: false
 
 - 收录载体：Robotics;Notes（アニメDVD/BD） ⑦
 
-### 收录名称
-
-- Side ep\. 僕らの新年
 
 ## 内容介绍
 
-待补充。
+动画第七卷收录广播剧，内容为机器人社2020年新年参拜的故事，主角为日高昴。

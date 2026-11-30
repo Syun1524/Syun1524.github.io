@@ -1,16 +1,20 @@
 ---
 title: "[7月28日12時48分]漆原るか編"
 originalTitle: "[7月28日12時48分]漆原るか編"
-description: "介绍待补充；暂以日文原名收录。"
+description: "Lab成员前传之一，从漆原琉华的视角描写7月28日的故事开端。"
 series: ["STEINS;GATE"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 scriptwriters: []
 released: "2010-10-20"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "Lab成员前传：漆原琉华篇"
+    url: "https://www.bilibili.com/video/BV1dt41177WV/?p=6"
+    kind: "中文资源"
+    note: "前传合集P6。"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/cd-sg.html"

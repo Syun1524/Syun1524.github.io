@@ -1,16 +1,24 @@
 ---
 title: "STEINS;GATE（アニメBD）①（収録ドラマ）"
 originalTitle: "STEINS;GATE（アニメBD）①"
-description: "介绍待补充；暂以日文原名收录。"
+description: "动画BD第一卷附赠的日常广播剧，收录Nico放送短剧第1～5回及温泉故事前篇。"
 series: ["STEINS;GATE"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 scriptwriters: []
 released: "2011-06-22"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "Nico放送广播剧：第1～5回"
+    url: "https://www.bilibili.com/video/BV1Hx411A7vZ/?p=1"
+    kind: "中文资源"
+    note: "中文字幕合集；本卷短剧对应P1～5，其他分P属于BD第五卷。"
+  - label: "王道定式的温泉：前篇"
+    url: "https://www.bilibili.com/video/BV1Hx411A7vZ/?p=13"
+    kind: "中文资源"
+    note: "中文字幕合集P13。"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/cd-sg.html"

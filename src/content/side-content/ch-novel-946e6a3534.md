@@ -4,7 +4,7 @@ originalTitle: "かおす；へっど"
 description: "介绍待补充；暂以日文原名收录。"
 series: ["CHAOS;HEAD"]
 type: "小说"
-resourceStatus: ""
+resourceStatus: "有原版"
 cover: ""
 authors: ["糸井 健一","小形 聖史"]
 released: "2008-12-01"

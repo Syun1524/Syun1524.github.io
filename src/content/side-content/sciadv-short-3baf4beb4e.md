@@ -1,10 +1,10 @@
 ---
-title: "箱の中の明日"
+title: "盒子里的明天"
 originalTitle: "箱の中の明日"
-description: "介绍待补充；暂以日文原名收录。"
+description: "三作联动短篇，推荐"
 series: ["CHAOS;HEAD","ROBOTICS;NOTES","STEINS;GATE"]
 type: "小说"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: ["安本 亨"]
 released: "2014-01-24"
@@ -30,10 +30,6 @@ draft: false
 
 - 收录载体：SCIENCE ADV SERIES 5 Years Jubilee
 
-### 收录名称
-
-- 箱の中の明日
-
 ## 内容介绍
 
-待补充。
+

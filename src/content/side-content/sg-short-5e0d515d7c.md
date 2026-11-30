@@ -1,10 +1,10 @@
 ---
-title: "STEINS;GATE Chapter6.5 遙遠のヴァルハラ"
+title: "STEINS;GATE Chapter6.5 遥远的瓦尔哈拉"
 originalTitle: "STEINS;GATE Chapter6.5 遙遠のヴァルハラ"
-description: "介绍待补充；暂以日文原名收录。"
+description: "林直孝创作的α世界线短篇，描写冈部等人受SERN控制后的处境，以及未来抵抗组织瓦尔基里成立的背景。"
 series: ["STEINS;GATE"]
 type: "小说"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: ["林 直孝"]
 released: "2010-08-13"

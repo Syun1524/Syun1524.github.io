@@ -1,16 +1,22 @@
 ---
 title: "催涙雨のパドル"
 originalTitle: "催涙雨のパドル"
-description: "介绍待补充；暂以日文原名收录。"
+description: "以椎名真由理独白为内容的广播剧，收录于《STEINS;GATE 0》动画原声带。"
 series: ["STEINS;GATE"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 scriptwriters: []
 released: "2018-09-19"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "催泪雨的涟漪（中文字幕）"
+    url: "https://www.bilibili.com/video/BV11W411S7eQ/"
+    kind: "中文资源"
+  - label: "催泪雨的Puddle（中文字幕可视化）"
+    url: "https://www.bilibili.com/video/BV1YW411U74n/"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/cd-sg.html"

@@ -1,10 +1,10 @@
 ---
-title: "カオス；チャット"
+title: "Chaos;Chat"
 originalTitle: "カオス；チャット"
-description: "介绍待补充；暂以日文原名收录。"
+description: "以G与N的网上聊天为内容、采用META形式呈现的短篇。"
 series: ["CHAOS;HEAD"]
 type: "小说"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: ["林 直孝"]
 released: "2008-12-28"

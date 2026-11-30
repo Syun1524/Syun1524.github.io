@@ -1,16 +1,19 @@
 ---
 title: "悠久無限のハシダコンチェルト"
 originalTitle: "悠久無限のハシダコンチェルト"
-description: "介绍待补充；暂以日文原名收录。"
+description: "桥田家庭广播剧三部曲的第二部，描写铃羽七岁时的家庭日常。"
 series: ["STEINS;GATE"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 scriptwriters: []
 released: "2018-04-30"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "悠久无限的桥田协奏曲（中文字幕合集）"
+    url: "https://www.bilibili.com/video/BV1BW411k7NN/"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/cd-sg.html"

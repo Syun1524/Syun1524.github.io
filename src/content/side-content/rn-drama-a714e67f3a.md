@@ -1,16 +1,19 @@
 ---
-title: "大徳淳和改造計画"
+title: "大德淳和改造计划"
 originalTitle: "大徳淳和改造計画"
-description: "介绍待补充；暂以日文原名收录。"
+description: "搞笑向小短剧合集"
 series: ["ROBOTICS;NOTES"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 scriptwriters: []
 released: "2012-06-28"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "B站熟肉01"
+    url: "https://www.bilibili.com/video/BV1WSZWBJEjf/"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/cd-sa.html"
@@ -22,14 +25,6 @@ spoiler: false
 draft: false
 ---
 
-## 条目信息
-
-- 收录载体：Robotics;Notes（ゲーム・フルイチオンライン購入）
-
-### 收录名称
-
-- 大徳淳和改造計画
-
 ## 内容介绍
 
-待补充。
+furu1online首发购入特典Drama CD，轻松日常向，共12话，每话3分钟左右。

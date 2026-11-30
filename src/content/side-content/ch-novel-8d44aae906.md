@@ -1,10 +1,10 @@
 ---
-title: "ブラッドチューン THE NOVELIZATION"
+title: "血色旋律 BLOOD TUNE THE NOVELIZATION"
 originalTitle: "ブラッドチューン THE NOVELIZATION"
-description: "介绍待补充；暂以日文原名收录。"
+description: "血色旋律的轻小说"
 series: ["CHAOS;HEAD"]
 type: "小说"
-resourceStatus: ""
+resourceStatus: "有原版"
 cover: ""
 authors: ["糸井 健一"]
 released: "2008-11-01"

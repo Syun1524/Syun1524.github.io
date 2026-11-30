@@ -1,16 +1,28 @@
 ---
 title: "STEINS;GATE（アニメBD）⑤（収録ドラマ）"
 originalTitle: "STEINS;GATE（アニメBD）⑤"
-description: "介绍待补充；暂以日文原名收录。"
+description: "动画BD第五卷附赠的日常广播剧，收录Nico放送短剧第6～12回及温泉故事后篇。"
 series: ["STEINS;GATE"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 scriptwriters: []
 released: "2011-10-26"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "Nico放送广播剧：第6～12回"
+    url: "https://www.bilibili.com/video/BV1Hx411A7vZ/?p=6"
+    kind: "中文资源"
+    note: "中文字幕合集；本卷短剧对应P6～12。"
+  - label: "王道定式的温泉：后篇"
+    url: "https://www.bilibili.com/video/BV1Hx411A7vZ/?p=14"
+    kind: "中文资源"
+    note: "中文字幕合集P14。"
+  - label: "凤凰院凶真的消失（Sarkkoth可视化）"
+    url: "https://www.bilibili.com/video/BV1EE41147va/"
+    kind: "中文资源"
+    note: "对应Nico放送广播剧合集P10；仅其中一段短剧。"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/cd-sg.html"

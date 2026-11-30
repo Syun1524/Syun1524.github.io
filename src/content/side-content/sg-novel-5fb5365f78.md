@@ -1,10 +1,10 @@
 ---
-title: "STEINS;GATE 5 六分儀のイディオム：後編"
+title: "STEINS;GATE 5 六分仪的习语：后篇"
 originalTitle: "STEINS;GATE 5 六分儀のイディオム：後編"
-description: "介绍待补充；暂以日文原名收录。"
+description: "本篇的菲莉丝视角、真由理视角、萌郁原创日常短篇"
 series: ["STEINS;GATE"]
 type: "小说"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: ["三輪 清宗"]
 released: "2012-06-01"

@@ -1,16 +1,19 @@
 ---
 title: "Next Baton"
 originalTitle: "Next Baton"
-description: "介绍待补充；暂以日文原名收录。"
+description: "秋穗单口剧"
 series: ["ROBOTICS;NOTES"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "有原版"
 cover: ""
 scriptwriters: []
 released: "2018-12-26"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "Youtube"
+    url: "https://www.youtube.com/watch?v=FY5JaPFLz44"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/cd-sa.html"
@@ -28,10 +31,7 @@ draft: false
 
 - 来源列示的发行编号：USSW\-0136
 
-### 收录名称
-
-- Next Baton
 
 ## 内容介绍
 
-待补充。
+RND的OP Avant Story实体专辑收录，秋穗单口剧，暂时仅有英语翻译。 

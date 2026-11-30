@@ -1,16 +1,19 @@
 ---
-title: "萌芽追想のアミティエ"
+title: "萌芽追想的友谊"
 originalTitle: "萌芽追想のアミティエ"
-description: "介绍待补充；暂以日文原名收录。"
+description: "安本亨创作的短篇小说，讲述桥田至与冈部伦太郎成为好友的经过。"
 series: ["STEINS;GATE"]
 type: "小说"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: ["安本 亨"]
 released: "2012-07-28"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "萌芽追想的友谊（超次元的轨迹译文）"
+    url: "https://tieba.baidu.com/p/2959410398"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/novel-sg.html"

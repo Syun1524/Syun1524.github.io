@@ -8,7 +8,7 @@ const covers = new Map(games.map(game => [game.id, game.data.cover]));
 const entries = await publishedSideContent();
 ---
 <Base title="首页">
-  <header class="page-heading"><h1>首页</h1><p class="page-origin">来自科学ADV中文资料站</p><p>六个主作品入口、按首发日期排列的游戏发行列表，以及  非游戏衍生内容汇总。</p><p><a href="/works/">作品导航</a> · <a href="/games/">游戏发行列表</a> · <a href="/side-content/">衍生内容目录</a> · <a href="/wiki/reading-guide/">阅读指南</a></p></header>
+  <header class="page-heading"><h1>首页</h1><p class="page-origin">来自科学ADV中文资料站</p><p>六个主作品入口、按首发日期排列的游戏发行列表，以及  非游戏衍生内容汇总。</p><p><a href="/games/">游戏发行列表</a> · <a href="/side-content/">衍生内容目录</a> · <a href="/wiki/reading-guide/">阅读指南</a></p></header>
   <section class="portal" aria-labelledby="portal-title">
     <div class="portal-heading"><h2 id="portal-title">科学<span>ADV</span></h2><p>系列作品</p></div>
     <div class="works-grid">{works.map(work => {

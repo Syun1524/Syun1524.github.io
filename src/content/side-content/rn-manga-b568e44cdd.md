@@ -1,10 +1,10 @@
 ---
-title: "マジキュー4コマ ROBOTICS;NOTES ①"
+title: "Magicube四格 ROBOTICS;NOTES ①"
 originalTitle: "マジキュー4コマ ROBOTICS;NOTES ①"
-description: "介绍待补充；暂以日文原名收录。"
+description: "官方同人四格漫画合集，只出了这一卷"
 series: ["ROBOTICS;NOTES"]
 type: "漫画"
-resourceStatus: ""
+resourceStatus: "有原版"
 cover: ""
 authors: []
 released: "2012-12-24"

@@ -1,16 +1,19 @@
 ---
 title: "コンプティーク 2011年7月号"
 originalTitle: "コンプティーク 2011年7月号"
-description: "介绍待补充；暂以日文原名收录。"
+description: "以红莉栖黑化为主题的搞笑广播剧，随《Comptiq》2011年7月号附赠。"
 series: ["STEINS;GATE"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 scriptwriters: []
 released: "2011-06-10"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "助手黑化了（中文字幕完整版）"
+    url: "https://www.bilibili.com/video/BV1gx411w7iH/"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/cd-sg.html"

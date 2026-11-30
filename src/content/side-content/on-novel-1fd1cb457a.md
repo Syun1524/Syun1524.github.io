@@ -1,10 +1,10 @@
 ---
 title: "Occultic;Nine ②"
 originalTitle: "Occultic;Nine ②"
-description: "介绍待补充；暂以日文原名收录。"
+description: "《OCCULTIC;NINE》原作小说第二卷，已有台湾官方中文译本。"
 series: ["OCCULTIC;NINE"]
 type: "小说"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: ["志倉 千代丸"]
 released: "2015-04-23"

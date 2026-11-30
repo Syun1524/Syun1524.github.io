@@ -1,16 +1,19 @@
 ---
 title: "陰晦曲折のシンフォニア"
 originalTitle: "陰晦曲折のシンフォニア"
-description: "介绍待补充；暂以日文原名收录。"
+description: "故事发生在《负荷领域的既视感》约一周前，冈部与红莉栖各自为挑选礼物向真由理求助。"
 series: ["STEINS;GATE"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 scriptwriters: []
 released: "2013-12-13"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "隐晦曲折的交响曲（中文字幕）"
+    url: "https://www.bilibili.com/video/BV1Us41137Jv/"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/cd-sg.html"

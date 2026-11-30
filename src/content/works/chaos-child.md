@@ -1,11 +1,17 @@
 ---
 name: "CHAOS;CHILD"
 title: "混沌之子"
-description: "作品简介、版本说明与获取渠道待补充。"
+description: "建议推完前三作后再玩"
 order: 4
-platforms: []
-languages: []
-links: []
+platforms: ["Xbox One","PS3","PS4","PSV","DMM","Steam","GOG","Switch"]
+languages: ["日语","汉语","英语"]
+links:
+  - label: "Steam"
+    url: "https://store.steampowered.com/app/970570/CHAOSCHILD/"
+    kind: "购买"
+  - label: "汉化组补丁发布页"
+    url: "https://tieba.baidu.com/p/9039046098"
+    kind: "补丁"
 updated: "2026-11-24"
 draft: false
 ---
@@ -16,8 +22,4 @@ draft: false
 
 ## 版本说明与阅读建议
 
-待核对各版本、平台及阅读前置条件后填写。
-
-## 参考资料
-
-待补充实际使用的资料来源。
+虽然PS4和PSV有官方繁中，B站上的Switch汉化貌似也是移植PS的，但是官中质量很差，不建议游玩。

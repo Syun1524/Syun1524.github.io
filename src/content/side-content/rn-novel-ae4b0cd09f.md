@@ -1,10 +1,10 @@
 ---
-title: "Robotics;Notes 瀬野宮みさ希の未発表手記"
-originalTitle: "Robotics;Notes 瀬野宮みさ希の未発表手記"
-description: "介绍待补充；暂以日文原名收录。"
+title: "Robotics;Notes 濑乃宫美纱希的未发表手记"
+originalTitle: "Robotics;Notes 瀬乃宮みさ希の未発表手記"
+description: "美纱希和君岛晃、爱理的过去，非常重要的内容补充"
 series: ["ROBOTICS;NOTES"]
 type: "小说"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: ["海法 紀光"]
 released: "2012-11-09"

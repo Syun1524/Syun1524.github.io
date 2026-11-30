@@ -1,10 +1,10 @@
 ---
 title: "Occultic;Nine ③"
 originalTitle: "Occultic;Nine ③"
-description: "介绍待补充；暂以日文原名收录。"
+description: "《OCCULTIC;NINE》原作小说第三卷；系列故事尚未完结。"
 series: ["OCCULTIC;NINE"]
 type: "小说"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: ["志倉 千代丸"]
 released: "2017-09-22"

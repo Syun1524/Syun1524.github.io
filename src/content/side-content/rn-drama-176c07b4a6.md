@@ -1,16 +1,19 @@
 ---
-title: "After ep.22 エピローグ～夢の終わりに～"
+title: "After ep.22 后日谈 梦想的终点"
 originalTitle: "After ep.22 エピローグ～夢の終わりに～"
-description: "介绍待补充；暂以日文原名收录。"
+description: "动画第九卷收录广播剧，讲述决战结束后的故事。"
 series: ["ROBOTICS;NOTES"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 scriptwriters: []
 released: "2013-09-25"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "B站熟肉"
+    url: "https://www.bilibili.com/video/BV1TMB4BjELM/"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/cd-sa.html"
@@ -26,10 +29,6 @@ draft: false
 
 - 收录载体：Robotics;Notes（アニメDVD/BD） ⑨
 
-### 收录名称
-
-- After ep\.22 エピローグ～夢の終わりに～
-
 ## 内容介绍
 
-待补充。
+动画第九卷收录广播剧，讲述决战结束后的故事。剧情和《有梦想的地方》以及DaSH有出入。

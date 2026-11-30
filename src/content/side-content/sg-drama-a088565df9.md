@@ -1,16 +1,19 @@
 ---
 title: "哀音悲調のアマデウス"
 originalTitle: "哀音悲調のアマデウス"
-description: "介绍待补充；暂以日文原名收录。"
+description: "以Amadeus独白为内容的广播剧，收录于《STEINS;GATE 0》片头曲相关唱片。"
 series: ["STEINS;GATE"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 scriptwriters: []
 released: "2015-11-25"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "哀音悲调的Amadeus（中文字幕）"
+    url: "https://www.bilibili.com/video/BV1Rp411f7cY/"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/cd-sg.html"

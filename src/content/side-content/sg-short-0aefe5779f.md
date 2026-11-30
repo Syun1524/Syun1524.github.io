@@ -1,16 +1,19 @@
 ---
 title: "承認共鳴の パードン"
 originalTitle: "承認共鳴の パードン"
-description: "介绍待补充；暂以日文原名收录。"
+description: "林直孝创作的短篇小说，以桐生萌郁的视角描写日常故事，作为剧场版BD限定版特典收录。"
 series: ["STEINS;GATE"]
 type: "小说"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: ["林 直孝"]
 released: "2013-05-11"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "承认共鸣的宽恕（民间译文）"
+    url: "http://tieba.baidu.com/p/2346789363"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/novel-sg.html"

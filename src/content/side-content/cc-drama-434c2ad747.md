@@ -1,16 +1,19 @@
 ---
-title: "拓留と世莉架は力士シールの夢を見るか？"
+title: "拓留和世莉架会梦见力士贴纸吗？"
 originalTitle: "拓留と世莉架は力士シールの夢を見るか？"
 description: "介绍待补充；暂以日文原名收录。"
 series: ["CHAOS;CHILD"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "有原版"
 cover: ""
 scriptwriters: []
 released: "2017-03-24"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "B站生肉"
+    url: "https://www.bilibili.com/video/BV1pD4y1Q7ks/"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/cd-sa.html"
@@ -26,9 +29,6 @@ draft: false
 
 - 收录载体：Chaos;Child（アニメDVD/BD） ①（先着予約購入）
 
-### 收录名称
-
-- 拓留と世莉架は力士シールの夢を見るか？
 
 ## 内容介绍
 

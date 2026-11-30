@@ -1,16 +1,22 @@
 ---
 title: "星芒のアリア"
 originalTitle: "星芒のアリア"
-description: "介绍待补充；暂以日文原名收录。"
+description: "以牧濑红莉栖独白为内容的广播剧，收录于《World-Line》。"
 series: ["STEINS;GATE"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 scriptwriters: []
 released: "2018-08-29"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "星芒的咏叹调（中文字幕）"
+    url: "https://www.bilibili.com/video/BV1DW411671A/"
+    kind: "中文资源"
+  - label: "星芒的咏叹调（另一字幕版本）"
+    url: "https://www.bilibili.com/video/BV1Rb411n7du/"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/cd-sg.html"

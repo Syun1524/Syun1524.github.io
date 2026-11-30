@@ -1,10 +1,10 @@
 ---
 title: "STEINS;GATE 2 形而上のネクローシス：Reverse"
 originalTitle: "STEINS;GATE 2 形而上のネクローシス：Reverse"
-description: "介绍待补充；暂以日文原名收录。"
+description: "三轮清宗创作的本篇小说化第二卷，改编游戏第四章至第六章的故事。"
 series: ["STEINS;GATE"]
 type: "小说"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: ["三輪 清宗"]
 released: "2011-11-01"

@@ -1,16 +1,19 @@
 ---
-title: "夢のある場所"
+title: "有梦想的地方"
 originalTitle: "夢のある場所"
-description: "介绍待补充；暂以日文原名收录。"
+description: "本篇故事的后日谈，衔接DaSH。"
 series: ["ROBOTICS;NOTES"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
-scriptwriters: []
+scriptwriters: ["安本亨"]
 released: "2019-01-31"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "B站熟肉"
+    url: "https://www.bilibili.com/video/BV1Lb411479m"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/cd-sa.html"
@@ -26,10 +29,7 @@ draft: false
 
 - 收录载体：Robotics;Notes DaSH（初回限定特典）
 
-### 收录名称
-
-- 夢のある場所
 
 ## 内容介绍
 
-待补充。
+本篇故事的后日谈，衔接DaSH。可在游玩DaSH前观看。

@@ -1,16 +1,19 @@
 ---
-title: "夢（尾上世莉架編）"
+title: "梦（尾上世莉架篇）"
 originalTitle: "夢（尾上世莉架編）"
 description: "介绍待补充；暂以日文原名收录。"
 series: ["CHAOS;CHILD"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 scriptwriters: []
 released: "2017-09-29"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "B站熟肉"
+    url: "https://www.bilibili.com/video/BV1Pq4y1B7V6/"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/cd-sa.html"
@@ -26,9 +29,6 @@ draft: false
 
 - 收录载体：Chaos;Child（アニメDVD/BD） ⑦
 
-### 收录名称
-
-- 夢（尾上世莉架編）
 
 ## 内容介绍
 

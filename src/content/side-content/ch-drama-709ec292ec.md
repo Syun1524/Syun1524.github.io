@@ -1,10 +1,10 @@
 ---
-title: "WEBカウントダウンボイス"
+title: "WEB倒计时语音"
 originalTitle: "WEBカウントダウンボイス"
 description: "介绍待补充；暂以日文原名收录。"
 series: ["CHAOS;HEAD"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "暂无资源"
 cover: ""
 scriptwriters: []
 released: "2008-04-25"

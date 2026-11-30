@@ -1,10 +1,10 @@
 ---
 title: "Robotics;Notes Phantom Snow ②"
 originalTitle: "Robotics;Notes Phantom Snow ②"
-description: "介绍待补充；暂以日文原名收录。"
+description: "爱理的漫画"
 series: ["ROBOTICS;NOTES"]
 type: "漫画"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: ["郷"]
 released: "2013-09-14"

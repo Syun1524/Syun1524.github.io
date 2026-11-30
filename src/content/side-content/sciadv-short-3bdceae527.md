@@ -1,10 +1,10 @@
 ---
-title: "妄想着衣のだーりん"
-originalTitle: "妄想着衣のだーりん"
-description: "介绍待补充；暂以日文原名收录。"
+title: "科学ADV Live朗读剧（昼部）"
+originalTitle: "科学ADVライブ朗読劇（昼の部）"
+description: "朗读剧，暂只找到台本"
 series: ["CHAOS;CHILD","STEINS;GATE"]
 type: "小说"
-resourceStatus: ""
+resourceStatus: "有原版"
 cover: ""
 authors: ["林 直孝"]
 released: "2015-12-29"
@@ -28,14 +28,9 @@ draft: false
 
 ## 条目信息
 
-- 收录载体：妄想着衣のだーりん
+- 收录载体：(C89)チヨスタ薄い本vol.2 妄想着衣のだーりん
 
-- 载体内的收录位置：科学ADVライブ朗読劇（昼の部）（台本） / 科学ADVライブ朗読劇（台本）
-
-### 收录名称
-
-- 科学ADVライブ朗読劇（昼の部）
-- 科学ADVライブ朗読劇
+- 载体内的收录位置：科学ADVライブ朗読劇（昼の部）（台本）
 
 ## 内容介绍
 

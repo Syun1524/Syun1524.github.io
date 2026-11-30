@@ -1,16 +1,27 @@
 ---
 title: "時限輪転のアルペジオ"
 originalTitle: "時限輪転のアルペジオ"
-description: "介绍待补充；暂以日文原名收录。"
+description: "Lab成员与真帆一起参加东京电机大学的学园祭；是真帆相关广播剧三部曲的第三部。"
 series: ["STEINS;GATE"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 scriptwriters: []
 released: "2013-06-28"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "时限轮转的琶音（中文字幕合集）"
+    url: "https://www.bilibili.com/video/BV1oa4y1x7yY/"
+    kind: "中文资源"
+  - label: "时限轮转的琶音（Sarkkoth可视化第一章）"
+    url: "https://www.bilibili.com/video/BV1eK4y1k7in/"
+    kind: "中文资源"
+    note: "仅第一章，非完整广播剧。"
+  - label: "真帆三部曲：时限轮转的琶音第一章"
+    url: "https://www.bilibili.com/video/BV1af4y1S7qS/?p=9"
+    kind: "中文资源"
+    note: "合并可视化版本P9；本篇仅收录第一章。"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/cd-sg.html"

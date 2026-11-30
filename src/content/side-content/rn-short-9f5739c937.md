@@ -1,16 +1,19 @@
 ---
-title: "地図と雨とマカロン"
+title: "地图、雨和马卡龙"
 originalTitle: "地図と雨とマカロン"
-description: "介绍待补充；暂以日文原名收录。"
+description: "讲述泽田敏行的故事"
 series: ["ROBOTICS;NOTES"]
 type: "小说"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: ["林 直孝"]
 released: "2012-09-29"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "Eight_tide贴吧发布页"
+    url: "https://tieba.baidu.com/p/10718619042"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/novel-sa.html"
@@ -28,10 +31,6 @@ draft: false
 
 - 来源列示的发行编号：ISBN978\-4\-04\-886756\-6
 
-### 收录名称
-
-- 地図と雨とマカロン
-
 ## 内容介绍
 
-待补充。
+收录于RN游戏设定集中。

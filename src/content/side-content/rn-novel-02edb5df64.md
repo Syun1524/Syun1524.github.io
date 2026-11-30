@@ -1,16 +1,19 @@
 ---
-title: "Robotics;Notes プロジェクト・プレアデス"
+title: "Robotics;Notes Project Pleiades"
 originalTitle: "Robotics;Notes プロジェクト・プレアデス"
-description: "介绍待补充；暂以日文原名收录。"
+description: "日高昴的前传小说，讲述他参加ROBO-ONE的故事。"
 series: ["ROBOTICS;NOTES"]
 type: "小说"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: ["foca"]
 released: "2012-09-29"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "贴吧发布页"
+    url: "https://tieba.baidu.com/p/10579077801"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/novel-sa.html"
@@ -24,7 +27,8 @@ draft: false
 
 ## 条目信息
 
-- 来源列示的发行编号：ISBN978\-4\-0472\-8305\-3
+- 日文原版：ISBN 978\-4\-0472\-8305\-3
+- 台版：ISBN 978\-986\-310\-797\-2
 
 ## 内容介绍
 

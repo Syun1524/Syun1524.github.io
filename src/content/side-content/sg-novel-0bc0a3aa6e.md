@@ -1,16 +1,19 @@
 ---
 title: "STEINS;GATE 負荷領域のデジャヴ ㊤"
 originalTitle: "STEINS;GATE 負荷領域のデジャヴ ㊤"
-description: "介绍待补充；暂以日文原名收录。"
+description: "浜崎达也创作的剧场版《负荷领域的既视感》改编小说上卷。"
 series: ["STEINS;GATE"]
 type: "小说"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: ["浜崎 達也"]
 released: "2013-05-01"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "负荷领域的既视感上卷（民间译文）"
+    url: "https://tieba.baidu.com/p/4414757471"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/novel-sg.html"

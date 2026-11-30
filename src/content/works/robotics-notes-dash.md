@@ -1,12 +1,21 @@
 ---
 name: "ROBOTICS;NOTES DaSH"
 title: "机器人笔记 DaSH"
-description: "作品简介、版本说明与获取渠道待补充。"
+description: "fd质量冒充正统续作"
 order: 7
 parent: robotics-notes
-platforms: []
-languages: []
-links: []
+platforms: ["PS4","Switch","Steam"]
+languages: ["日语","汉语","英语"]
+links:
+  - label: "Steam"
+    url: "https://store.steampowered.com/app/1111390/ROBOTICSNOTES_DaSH/"
+    kind: "购买"
+  - label: "补丁发布页"
+    url: "https://tieba.baidu.com/p/11056895769"
+    kind: "补丁"
+  - label: "补丁Github下载"
+    url: "https://github.com/Syun1524/RND_Chinese/releases"
+    kind: "补丁"
 updated: "2026-11-24"
 draft: false
 ---
@@ -15,10 +24,3 @@ draft: false
 
 待补充。
 
-## 版本说明与阅读建议
-
-待核对各版本、平台及阅读前置条件后填写。
-
-## 参考资料
-
-待补充实际使用的资料来源。

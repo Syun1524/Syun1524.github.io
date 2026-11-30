@@ -1,10 +1,10 @@
 ---
 name: "ROBOTICS;NOTES"
-title: "机器人笔记"
-description: "作品简介、版本说明与获取渠道待补充。"
+title: "机器人笔记/机械学报告"
+description: "推荐，有官中，可使用PS3模拟器游玩"
 order: 3
-platforms: []
-languages: []
+platforms: ["Xbox 360","PS3"]
+languages: ["日语","汉语"]
 links: []
 updated: "2026-11-24"
 draft: false
@@ -14,10 +14,3 @@ draft: false
 
 待补充。
 
-## 版本说明与阅读建议
-
-待核对各版本、平台及阅读前置条件后填写。
-
-## 参考资料
-
-待补充实际使用的资料来源。
