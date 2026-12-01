@@ -4,7 +4,7 @@ originalTitle: "Steins;Gate 閉時曲線のエピグラフ ①"
 description: "β小说漫画化"
 series: ["STEINS;GATE"]
 type: "漫画"
-resourceStatus: "暂无资源"
+resourceStatus: "有汉化"
 cover: ""
 authors: ["吉田 糺"]
 released: "2013-07-13"
@@ -28,4 +28,4 @@ draft: false
 
 ## 内容介绍
 
-似无完整汉化，资源站有20话
+似无全篇完整汉化，资源站有20话

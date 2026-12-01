@@ -1,5 +1,5 @@
 ---
-title: "承認共鳴の パードン"
+title: "承认共鸣的宽恕"
 originalTitle: "承認共鳴の パードン"
 description: "林直孝创作的短篇小说，以桐生萌郁的视角描写日常故事，作为剧场版BD限定版特典收录。"
 series: ["STEINS;GATE"]

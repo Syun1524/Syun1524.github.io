@@ -13,7 +13,7 @@ chineseStatus: "待核实"
 links:
   - label: "Eight_tide贴吧发布页"
     url: "https://tieba.baidu.com/p/10718619042"
-    kind: "中文资源"
+    kind: "译者发布"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/novel-sa.html"

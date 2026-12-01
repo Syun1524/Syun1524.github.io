@@ -10,7 +10,10 @@ authors: ["海法 紀光"]
 released: "2012-11-09"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "天光逸贴吧发布页"
+    url: "https://tieba.baidu.com/p/5550228007"
+    kind: "译者发布"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/novel-sa.html"

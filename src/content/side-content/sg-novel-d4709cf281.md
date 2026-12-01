@@ -1,7 +1,7 @@
 ---
-title: "STEINS;GATE 変移空間のオクテット ②"
+title: "STEINS;GATE 变移空间的八比特 ②"
 originalTitle: "STEINS;GATE 変移空間のオクテット ②"
-description: "明时士栄创作的《变移空间的八重奏》游戏改编小说第二卷，改编自8bit风格的衍生游戏。"
+description: "8bit游戏改编小说第二卷，相比游戏添加了更多内容"
 series: ["STEINS;GATE"]
 type: "小说"
 resourceStatus: "有汉化"
@@ -11,7 +11,7 @@ released: "2013-02-20"
 prerequisites: []
 chineseStatus: "待核实"
 links:
-  - label: "变移空间的八重奏下卷（民间译文）"
+  - label: "变移空间的八比特下卷（民间译文）"
     url: "https://tieba.baidu.com/p/5553405112"
     kind: "中文资源"
 sources:

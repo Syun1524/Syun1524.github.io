@@ -1,10 +1,10 @@
 ---
 title: "STEINS;GATE 0 亡失流转的孤独㊤"
 originalTitle: "STEINS;GATE ゼロ 亡失流転のソリチュード㊤"
-description: "介绍待补充；暂以日文原名收录。"
+description: "0游戏的原创线的小说化"
 series: ["STEINS;GATE"]
 type: "小说"
-resourceStatus: "暂无资源"
+resourceStatus: "有原版"
 cover: ""
 authors: ["浜崎 達也"]
 released: "2018-08-01"

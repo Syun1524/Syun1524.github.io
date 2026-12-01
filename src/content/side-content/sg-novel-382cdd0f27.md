@@ -1,5 +1,5 @@
 ---
-title: "STEINS;GATE 2 形而上のネクローシス：Reverse"
+title: "STEINS;GATE 2 形而上的坏死：Reverse"
 originalTitle: "STEINS;GATE 2 形而上のネクローシス：Reverse"
 description: "三轮清宗创作的本篇小说化第二卷，改编游戏第四章至第六章的故事。"
 series: ["STEINS;GATE"]

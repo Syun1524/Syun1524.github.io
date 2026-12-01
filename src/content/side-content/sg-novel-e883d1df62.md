@@ -1,5 +1,5 @@
 ---
-title: "STEINS;GATE 変移空間のオクテット ①"
+title: "STEINS;GATE 变移空间的八比特 ①"
 originalTitle: "STEINS;GATE 変移空間のオクテット ①"
 description: "明时士栄创作的《变移空间的八重奏》游戏改编小说第一卷，改编自8bit风格的衍生游戏。"
 series: ["STEINS;GATE"]

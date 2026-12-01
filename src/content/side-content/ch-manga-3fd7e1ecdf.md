@@ -4,7 +4,7 @@ originalTitle: "Chaos;HEAd BLUE COMPLEX ②"
 description: "濑名和梢梢视角"
 series: ["CHAOS;HEAD"]
 type: "漫画"
-resourceStatus: "暂无资源"
+resourceStatus: "有原版"
 cover: ""
 authors: ["沙垣 長子"]
 released: "2009-08-22"
@@ -28,4 +28,4 @@ draft: false
 
 ## 内容介绍
 
-待补充。
+有台版繁中，民间有不完整汉化

@@ -1,7 +1,7 @@
 ---
-title: "STEINS;GATE 永劫回帰のパンドラ"
+title: "STEINS;GATE 永劫回归的潘多拉"
 originalTitle: "STEINS;GATE 永劫回帰のパンドラ"
-description: "介绍待补充；暂以日文原名收录。"
+description: "β小说三部曲第二部"
 series: ["STEINS;GATE"]
 type: "小说"
 resourceStatus: "有汉化"

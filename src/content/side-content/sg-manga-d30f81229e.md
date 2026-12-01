@@ -4,7 +4,7 @@ originalTitle: "Steins;Gate 史上最強のスライトフィーバー ①"
 description: "介绍待补充"
 series: ["STEINS;GATE"]
 type: "漫画"
-resourceStatus: "暂无资源"
+resourceStatus: "有汉化"
 cover: ""
 authors: ["森田 柚花"]
 released: "2011-06-25"

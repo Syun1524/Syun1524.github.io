@@ -1,7 +1,7 @@
 ---
-title: "承認共鳴の スーヴェニア"
+title: "承认共鸣的馈赠"
 originalTitle: "承認共鳴の スーヴェニア"
-description: "介绍待补充；暂以日文原名收录。"
+description: "林直孝创作的短篇小说，以桐生萌郁的视角描写日常故事，作为剧场版BD限定版特典收录。"
 series: ["STEINS;GATE"]
 type: "小说"
 resourceStatus: "有汉化"

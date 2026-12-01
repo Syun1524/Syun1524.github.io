@@ -1,7 +1,7 @@
 ---
 title: "五月雨的挽歌"
 originalTitle: "五月雨のラメント"
-description: "描写未来β世界线的短篇小说，收录于《STEINS;GATE 0》动画BD全卷购买特典册。"
+description: "描写未来β世界线的短篇小说，主角为琉华子"
 series: ["STEINS;GATE"]
 type: "小说"
 resourceStatus: "有汉化"
@@ -13,7 +13,7 @@ chineseStatus: "待核实"
 links:
   - label: "五月雨的挽歌（中文译文）"
     url: "https://www.bilibili.com/opus/947055999785631752/"
-    kind: "中文资源"
+    kind: "译者发布"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/novel-sg.html"
@@ -30,10 +30,6 @@ draft: false
 - 收录载体：STEINS;GATE ゼロ（アニメBD）全巻購入応募特典
 
 - 载体内的收录位置：SPECIAL BONUS BOOK
-
-### 收录名称
-
-- 五月雨のラメント
 
 ## 内容介绍
 

@@ -14,7 +14,6 @@ links:
   - label: "灾厄降临的假日（qoohb译文）"
     url: "https://tieba.baidu.com/p/1107099604"
     kind: "中文资源"
-    note: "对应本条目收录的短篇小说；不是整本资料书的汉化。"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/novel-sg.html"

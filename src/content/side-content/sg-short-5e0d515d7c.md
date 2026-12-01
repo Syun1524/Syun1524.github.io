@@ -10,7 +10,10 @@ authors: ["林 直孝"]
 released: "2010-08-13"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "科a图书馆页面"
+    url: "https://lib.sci-adv.org/archives/9c8715d5/"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/novel-sg.html"

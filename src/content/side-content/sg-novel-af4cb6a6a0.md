@@ -1,7 +1,7 @@
 ---
-title: "STEINS;GATE 哀心迷図のバベル"
+title: "STEINS;GATE 哀心迷途的巴别塔"
 originalTitle: "STEINS;GATE 哀心迷図のバベル"
-description: "明时士栄创作的《哀心迷图的巴别塔》小说版，改编自同名广播剧。"
+description: "明时士荣创作的《哀心迷图的巴别塔》小说版，改编自同名广播剧。"
 series: ["STEINS;GATE"]
 type: "小说"
 resourceStatus: "有汉化"

@@ -31,10 +31,6 @@ draft: false
 
 - 载体内的收录位置：THIS SIDE OF PARADISE
 
-### 收录名称
-
-- 萌芽追想のアミティエ
-
 ## 内容介绍
 
 待补充。

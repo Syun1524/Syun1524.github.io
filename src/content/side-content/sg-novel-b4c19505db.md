@@ -1,7 +1,7 @@
 ---
-title: "STEINS;GATE 無限遠点のアルタイル"
+title: "STEINS;GATE 无限远点的牵牛星"
 originalTitle: "STEINS;GATE 無限遠点のアルタイル"
-description: "介绍待补充；暂以日文原名收录。"
+description: "β小说三部曲第三部"
 series: ["STEINS;GATE"]
 type: "小说"
 resourceStatus: "有汉化"

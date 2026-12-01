@@ -1,5 +1,5 @@
 ---
-title: "STEINS;GATE 3 境界面上のシュタインズ・ゲート：Rebirth"
+title: "STEINS;GATE 3 境界面上的命运石之门：Rebirth"
 originalTitle: "STEINS;GATE 3 境界面上のシュタインズ・ゲート：Rebirth"
 description: "三轮清宗创作的本篇小说化第三卷，改编游戏第七章至最终章的故事。"
 series: ["STEINS;GATE"]

@@ -1,5 +1,5 @@
 ---
-title: "STEINS;GATE 円環連鎖のウロボロス ②"
+title: "STEINS;GATE 圆环连锁的衔尾蛇 ②"
 originalTitle: "STEINS;GATE 円環連鎖のウロボロス ②"
 description: "海羽超史郎创作的本篇改编小说第二卷；情节与世界设定和游戏有所不同。"
 series: ["STEINS;GATE"]

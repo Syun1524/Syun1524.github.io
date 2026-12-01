@@ -1,7 +1,7 @@
 ---
-title: "STEINS;GATE 閉時曲線のエピグラフ"
+title: "STEINS;GATE 闭时曲线的碑文"
 originalTitle: "STEINS;GATE 閉時曲線のエピグラフ"
-description: "β世界线的官方外传小说，以比屋定真帆为中心，描写冈部放弃拯救红莉栖之后的故事。"
+description: "β小说三部曲第一部，0的前身"
 series: ["STEINS;GATE"]
 type: "小说"
 resourceStatus: "有汉化"

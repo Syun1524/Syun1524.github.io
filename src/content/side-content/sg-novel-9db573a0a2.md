@@ -1,5 +1,5 @@
 ---
-title: "STEINS;GATE 比翼連理のアンダーリン ③"
+title: "STEINS;GATE 比翼连理的非恋人 ③"
 originalTitle: "STEINS;GATE 比翼連理のアンダーリン ③"
 description: "《圆环连锁的衔尾蛇》续作第三卷，沿用其世界观，结合《比翼恋理的爱人》的情节与《暗黑次元的海德》的设定，以δ世界线为主。"
 series: ["STEINS;GATE"]
@@ -32,4 +32,4 @@ draft: false
 
 ## 内容介绍
 
-待补充。
+有台版繁中，资源站有民间简中

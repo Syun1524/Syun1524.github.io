@@ -14,7 +14,7 @@ links:
   - label: "N.R.W. 明信片故事（日文）"
     url: "https://nrw.nobody.jp/sa/railway_posca.html"
     kind: "其他资源"
-    note: "对应活动明信片中收录的原创故事，不是活动影片或LINE聊天记录。"
+
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/novel-sg.html"

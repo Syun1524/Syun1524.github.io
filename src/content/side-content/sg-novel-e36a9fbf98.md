@@ -1,7 +1,7 @@
 ---
 title: "STEINS;GATE 4 六分仪的习语：前篇"
 originalTitle: "STEINS;GATE 4 六分儀のイディオム：前編"
-description: "从铃羽与红莉栖的视角补充本篇故事，主要改写动画版情节，也包含原创内容。"
+description: "从铃羽与红莉栖的视角补充本篇故事，其中包含铃羽回到过去之后的情节"
 series: ["STEINS;GATE"]
 type: "小说"
 resourceStatus: "有汉化"
@@ -11,7 +11,7 @@ released: "2012-05-01"
 prerequisites: []
 chineseStatus: "待核实"
 links:
-  - label: "六分仪的习语前篇：铃羽篇"
+  - label: "铃羽篇-渊源时流的悲怆"
     url: "https://www.bilibili.com/opus/957397082975502336"
     kind: "中文资源"
   - label: "六分仪的习语前篇：红莉栖篇"
