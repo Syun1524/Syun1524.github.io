@@ -1,10 +1,10 @@
 ---
-title: "Steins;Gate 比翼恋理のスイーツはにーふぁいなる"
+title: "Steins;Gate 比翼恋理的Sweets Honey Final"
 originalTitle: "Steins;Gate 比翼恋理のスイーツはにーふぁいなる"
-description: "介绍待补充；暂以日文原名收录。"
+description: "比翼助手线漫画第三卷失忆篇"
 series: ["STEINS;GATE"]
 type: "漫画"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: ["筒井 大志"]
 released: "2013-07-10"

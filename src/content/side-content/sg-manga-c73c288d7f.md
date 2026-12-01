@@ -1,10 +1,10 @@
 ---
-title: "Steins;Gate 亡環のリベリオン ②"
+title: "Steins;Gate 亡环的逆谋 ②"
 originalTitle: "Steins;Gate 亡環のリベリオン ②"
-description: "介绍待补充；暂以日文原名收录。"
+description: "本篇铃羽视角，林直孝原案，推荐"
 series: ["STEINS;GATE"]
 type: "漫画"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: ["水田 ケンジ"]
 released: "2011-04-09"

@@ -1,10 +1,10 @@
 ---
-title: "しゅたいんず・げーと！ 出張版"
+title: "命运石之萌！ 出張版"
 originalTitle: "しゅたいんず・げーと！ 出張版"
 description: "介绍待补充；暂以日文原名收录。"
 series: ["STEINS;GATE"]
 type: "漫画"
-resourceStatus: ""
+resourceStatus: "有原版"
 cover: ""
 authors: ["nini"]
 released: "2012-08-18"
@@ -28,9 +28,6 @@ draft: false
 
 - 载体内的收录位置：科学アドベンチャーシリーズ特集小冊子 科学ADV読本
 
-### 收录名称
-
-- 出張版
 
 ## 内容介绍
 

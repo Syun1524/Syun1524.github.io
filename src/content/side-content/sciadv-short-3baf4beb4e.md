@@ -10,7 +10,10 @@ authors: ["安本 亨"]
 released: "2014-01-24"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "科a图书馆页面"
+    url: "https://lib.sci-adv.org/archives/35326bbd/"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/novel-sa.html"
@@ -32,4 +35,4 @@ draft: false
 
 ## 内容介绍
 
-
+原载于SCIENCE ADV SERIES 5 Years Jubilee，《妄想世界线》收录翻译。

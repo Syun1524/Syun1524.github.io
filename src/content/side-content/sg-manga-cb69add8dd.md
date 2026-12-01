@@ -1,7 +1,7 @@
 ---
-title: "Steins;Gate 閉時曲線のエピグラフ ②"
+title: "Steins;Gate 闭时曲线的碑文 ②"
 originalTitle: "Steins;Gate 閉時曲線のエピグラフ ②"
-description: "介绍待补充；暂以日文原名收录。"
+description: "广播剧漫画化"
 series: ["STEINS;GATE"]
 type: "漫画"
 resourceStatus: ""

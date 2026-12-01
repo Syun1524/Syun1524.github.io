@@ -1,10 +1,10 @@
 ---
-title: "Steins;Gate 哀心迷図のバベル ③"
+title: "Steins;Gate 哀心迷途的巴别塔 ③"
 originalTitle: "Steins;Gate 哀心迷図のバベル ③"
-description: "介绍待补充；暂以日文原名收录。"
+description: "广播剧漫画化，推荐"
 series: ["STEINS;GATE"]
 type: "漫画"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: ["成家 慎一郎"]
 released: "2014-01-17"

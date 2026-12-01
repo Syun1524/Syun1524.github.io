@@ -1,16 +1,19 @@
 ---
-title: "Steins;Gate コミックフラグメンツ 並行世界のシノプシス"
+title: "命运石之门 漫画集锦篇 平行世界的概要"
 originalTitle: "Steins;Gate コミックフラグメンツ 並行世界のシノプシス"
-description: "介绍待补充；暂以日文原名收录。"
+description: "官方同人集"
 series: ["STEINS;GATE"]
 type: "漫画"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: []
 released: "2011-09-10"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "贴吧发布页"
+    url: "https://tieba.baidu.com/p/7578503045"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/comic-sg.html"

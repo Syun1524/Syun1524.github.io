@@ -1,10 +1,10 @@
 ---
 title: "世界線 0.00000000"
 originalTitle: "世界線 0.00000000"
-description: "介绍待补充；暂以日文原名收录。"
+description: "亡环的叛逆特典册子收录，桶子继承冈伦遗志"
 series: ["STEINS;GATE"]
 type: "漫画"
-resourceStatus: ""
+resourceStatus: "有原版"
 cover: ""
 authors: ["水田 ケンジ"]
 released: "2011-10-08"

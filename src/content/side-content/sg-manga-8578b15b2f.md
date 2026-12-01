@@ -1,10 +1,10 @@
 ---
-title: "Steins;Gate 0 電撃コミックアンソロジー"
+title: "Steins;Gate 0 电击漫画集锦篇"
 originalTitle: "Steins;Gate 0 電撃コミックアンソロジー"
-description: "介绍待补充；暂以日文原名收录。"
+description: "官方同人集"
 series: ["STEINS;GATE"]
 type: "漫画"
-resourceStatus: ""
+resourceStatus: "有原版"
 cover: ""
 authors: []
 released: "2016-05-27"

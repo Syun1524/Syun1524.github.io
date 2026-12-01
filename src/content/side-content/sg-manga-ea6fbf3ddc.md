@@ -1,10 +1,10 @@
 ---
-title: "Steins;Gate 比翼恋理のスイーツはにー"
+title: "Steins;Gate 比翼恋理的Sweets Honey"
 originalTitle: "Steins;Gate 比翼恋理のスイーツはにー"
-description: "介绍待补充；暂以日文原名收录。"
+description: "比翼助手线漫画，与游戏剧情相当，有后续原创高中篇和失忆篇"
 series: ["STEINS;GATE"]
 type: "漫画"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: ["筒井 大志"]
 released: "2012-04-10"

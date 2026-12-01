@@ -10,7 +10,14 @@ authors: ["林 直孝"]
 released: "2009-08-05"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "科a图书馆页面"
+    url: "https://lib.sci-adv.org/archives/c73995dc/"
+    kind: "中文资源"
+  - label: "贴吧发布页"
+    url: "https://tieba.baidu.com/p/3302336953"
+    kind: "译者发布"
+
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/novel-sa.html"

@@ -4,7 +4,7 @@ originalTitle: "かおすへっどH"
 description: "介绍待补充；暂以日文原名收录。"
 series: ["CHAOS;HEAD"]
 type: "漫画"
-resourceStatus: ""
+resourceStatus: "有原版"
 cover: ""
 authors: ["みづき たけひと"]
 released: "2009-03-27"

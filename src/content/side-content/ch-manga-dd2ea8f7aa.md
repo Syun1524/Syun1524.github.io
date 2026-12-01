@@ -1,7 +1,7 @@
 ---
-title: "Chaos;HEAd 公式アンソロジーコミック 妄想暴走編"
+title: "Chaos;HEAd 官方漫画集锦 妄想暴走篇"
 originalTitle: "Chaos;HEAd 公式アンソロジーコミック 妄想暴走編"
-description: "介绍待补充；暂以日文原名收录。"
+description: "官方同人集"
 series: ["CHAOS;HEAD"]
 type: "漫画"
 resourceStatus: ""

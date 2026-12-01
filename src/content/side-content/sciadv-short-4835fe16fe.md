@@ -10,7 +10,10 @@ authors: ["林 直孝"]
 released: "2009-09-30"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "科a图书馆页面"
+    url: "https://lib.sci-adv.org/archives/becaecf9/"
+    kind: "中文资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/novel-sa.html"

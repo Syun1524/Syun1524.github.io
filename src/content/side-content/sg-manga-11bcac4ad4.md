@@ -1,10 +1,10 @@
 ---
 title: "劇場版Steins;Gate 負荷領域のデジャヴ ②"
 originalTitle: "劇場版Steins;Gate 負荷領域のデジャヴ ②"
-description: "介绍待补充；暂以日文原名收录。"
+description: "剧场版漫画化"
 series: ["STEINS;GATE"]
 type: "漫画"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: ["九我山 レキ"]
 released: "2013-12-26"

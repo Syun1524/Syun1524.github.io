@@ -1,10 +1,10 @@
 ---
 title: "Steins;Gate ①"
 originalTitle: "Steins;Gate ①"
-description: "介绍待补充；暂以日文原名收录。"
+description: "主线漫画，一般"
 series: ["STEINS;GATE"]
 type: "漫画"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: ["さらち よみ"]
 released: "2010-06-19"

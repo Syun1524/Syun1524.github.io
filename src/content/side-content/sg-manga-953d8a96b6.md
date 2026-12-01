@@ -1,10 +1,10 @@
 ---
-title: "STEINS;GATE コミックアンソロジー タイムトラベラーズテイル③"
+title: "STEINS;GATE 漫画集锦篇 时间旅行者物语③"
 originalTitle: "STEINS;GATE コミックアンソロジー タイムトラベラーズテイル③"
-description: "介绍待补充；暂以日文原名收录。"
+description: "官方同人集"
 series: ["STEINS;GATE"]
 type: "漫画"
-resourceStatus: ""
+resourceStatus: "有原版"
 cover: ""
 authors: []
 released: "2013-04-25"

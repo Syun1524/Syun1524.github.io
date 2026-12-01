@@ -1,7 +1,7 @@
 ---
-title: "Steins;Gate 無限遠点のアークライト"
+title: "Steins;Gate 无限远点的弧光灯"
 originalTitle: "Steins;Gate 無限遠点のアークライト"
-description: "介绍待补充；暂以日文原名收录。"
+description: "广播剧漫画化"
 series: ["STEINS;GATE"]
 type: "漫画"
 resourceStatus: ""

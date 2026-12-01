@@ -1,7 +1,7 @@
 ---
 title: "Steins;Gate ③"
 originalTitle: "Steins;Gate ③"
-description: "介绍待补充；暂以日文原名收录。"
+description: "主线漫画，一般"
 series: ["STEINS;GATE"]
 type: "漫画"
 resourceStatus: ""

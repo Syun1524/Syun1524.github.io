@@ -1,7 +1,7 @@
 ---
-title: "Steins;Gate 閉時曲線のエピグラフ ①"
+title: "Steins;Gate 闭时曲线的碑文 ①"
 originalTitle: "Steins;Gate 閉時曲線のエピグラフ ①"
-description: "介绍待补充；暂以日文原名收录。"
+description: "β小说漫画化"
 series: ["STEINS;GATE"]
 type: "漫画"
 resourceStatus: ""
@@ -28,4 +28,4 @@ draft: false
 
 ## 内容介绍
 
-待补充。
+似无完整汉化，资源站有20话

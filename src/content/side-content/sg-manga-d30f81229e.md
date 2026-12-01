@@ -1,7 +1,7 @@
 ---
-title: "Steins;Gate 史上最強のスライトフィーバー ①"
+title: "Steins;Gate 史上最强的轻度狂热 ①"
 originalTitle: "Steins;Gate 史上最強のスライトフィーバー ①"
-description: "介绍待补充；暂以日文原名收录。"
+description: "介绍待补充"
 series: ["STEINS;GATE"]
 type: "漫画"
 resourceStatus: ""

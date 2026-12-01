@@ -1,10 +1,10 @@
 ---
 title: "Steins;Gate DROPS"
 originalTitle: "Steins;Gate DROPS"
-description: "介绍待补充；暂以日文原名收录。"
+description: "比翼各线漫画化"
 series: ["STEINS;GATE"]
 type: "漫画"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: ["Carawey"]
 released: "2012-04-14"

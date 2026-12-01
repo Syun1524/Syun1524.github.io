@@ -1,10 +1,10 @@
 ---
 title: "Steins;Gate 0 ③"
 originalTitle: "Steins;Gate 0 ③"
-description: "介绍待补充；暂以日文原名收录。"
+description: "0篇漫画"
 series: ["STEINS;GATE"]
 type: "漫画"
-resourceStatus: ""
+resourceStatus: "有原版"
 cover: ""
 authors: ["姫乃 タカ"]
 released: "2018-09-04"

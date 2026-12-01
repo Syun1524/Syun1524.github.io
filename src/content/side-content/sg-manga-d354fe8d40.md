@@ -1,7 +1,7 @@
 ---
-title: "Steins;Gate 永劫回帰のパンドラ①"
+title: "Steins;Gate 永劫回归的潘多拉①"
 originalTitle: "Steins;Gate 永劫回帰のパンドラ①"
-description: "介绍待补充；暂以日文原名收录。"
+description: "β小说漫画化，一卷坑"
 series: ["STEINS;GATE"]
 type: "漫画"
 resourceStatus: ""

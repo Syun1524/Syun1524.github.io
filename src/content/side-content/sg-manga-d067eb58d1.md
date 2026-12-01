@@ -1,10 +1,10 @@
 ---
-title: "Steins;Gate コミックフラグメンツ 忘却曲線のナラトロジー"
+title: "Steins;Gate 漫画集锦篇 忘却曲线的叙事学"
 originalTitle: "Steins;Gate コミックフラグメンツ 忘却曲線のナラトロジー"
-description: "介绍待补充；暂以日文原名收录。"
+description: "官方同人集"
 series: ["STEINS;GATE"]
 type: "漫画"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: []
 released: "2011-10-06"

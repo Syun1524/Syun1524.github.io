@@ -1,7 +1,7 @@
 ---
 title: "Chaos;HEAd"
 originalTitle: "Chaos;HEAd"
-description: "介绍待补充；暂以日文原名收录。"
+description: "主线漫画"
 series: ["CHAOS;HEAD"]
 type: "漫画"
 resourceStatus: ""

@@ -1,10 +1,10 @@
 ---
-title: "しゅたいんず・げーと！ ②"
+title: "命运石之萌！ ②"
 originalTitle: "しゅたいんず・げーと！ ②"
-description: "介绍待补充；暂以日文原名收录。"
+description: "官方同人"
 series: ["STEINS;GATE"]
 type: "漫画"
-resourceStatus: ""
+resourceStatus: "有原版"
 cover: ""
 authors: ["nini"]
 released: "2012-05-23"
@@ -28,4 +28,4 @@ draft: false
 
 ## 内容介绍
 
-待补充。
+有台版繁中，网络仅有日版

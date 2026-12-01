@@ -1,10 +1,10 @@
 ---
 title: "Chaos;HEAd らぶChu☆Chu！ ③"
 originalTitle: "Chaos;HEAd らぶChu☆Chu！ ③"
-description: "介绍待补充；暂以日文原名收录。"
+description: "CHLCC漫画化"
 series: ["CHAOS;HEAD"]
 type: "漫画"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: ["佐倉 乎美"]
 released: "2012-06-15"

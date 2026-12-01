@@ -1,10 +1,10 @@
 ---
-title: "Steins;Gate 恩讐のブラウニアンモーション ②"
+title: "Steins;Gate 恩仇的布朗运动 ②"
 originalTitle: "Steins;Gate 恩讐のブラウニアンモーション ②"
-description: "介绍待补充；暂以日文原名收录。"
+description: "店长的过去的故事，推荐"
 series: ["STEINS;GATE"]
 type: "漫画"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: ["吉田 糺"]
 released: "2012-07-14"

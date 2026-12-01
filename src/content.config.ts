@@ -50,7 +50,7 @@ const sideContent = defineCollection({
   schema: z.object({
     title: z.string().min(1),
     originalTitle: z.string().optional(),
-    description: z.string().min(1),
+    description: z.string(),
     series: z.array(z.string().min(1)).min(1),
     type: z.enum(sideContentTypes),
     resourceStatus,

@@ -1,10 +1,10 @@
 ---
 title: "Steins;Gate 0 ②"
 originalTitle: "Steins;Gate 0 ②"
-description: "介绍待补充；暂以日文原名收录。"
+description: "0线漫画"
 series: ["STEINS;GATE"]
 type: "漫画"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: ["姫乃 タカ"]
 released: "2018-05-02"

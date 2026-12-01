@@ -1,10 +1,10 @@
 ---
-title: "Steins;Gate 恩讐のブラウニアンモーション ①"
+title: "Steins;Gate 恩仇的布朗运动 ①"
 originalTitle: "Steins;Gate 恩讐のブラウニアンモーション ①"
-description: "介绍待补充；暂以日文原名收录。"
+description: "店长的过去的故事，推荐"
 series: ["STEINS;GATE"]
 type: "漫画"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: ["溝口 岳史"]
 released: "2011-05-14"

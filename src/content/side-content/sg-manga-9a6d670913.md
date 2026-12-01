@@ -1,10 +1,10 @@
 ---
 title: "マジキュー4コマ STEINS;GATE 世界線変動率x.091015％④"
 originalTitle: "マジキュー4コマ STEINS;GATE 世界線変動率x.091015％④"
-description: "介绍待补充；暂以日文原名收录。"
+description: "官方同人集"
 series: ["STEINS;GATE"]
 type: "漫画"
-resourceStatus: ""
+resourceStatus: "有原版"
 cover: ""
 authors: []
 released: "2011-12-24"
@@ -28,4 +28,4 @@ draft: false
 
 ## 内容介绍
 
-待补充。
+有大佬正在翻译

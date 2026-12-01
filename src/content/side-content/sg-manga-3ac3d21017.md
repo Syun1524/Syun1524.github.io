@@ -1,10 +1,10 @@
 ---
-title: "Steins;Gate 変移空間のオクテット"
+title: "Steins;Gate 变移空间的八比特"
 originalTitle: "Steins;Gate 変移空間のオクテット"
-description: "介绍待补充；暂以日文原名收录。"
+description: "8bit游戏漫画化"
 series: ["STEINS;GATE"]
 type: "漫画"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: ["池上 竜矢"]
 released: "2013-04-13"
