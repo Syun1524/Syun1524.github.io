@@ -1,7 +1,7 @@
 ---
 title: "元気にビシィッと！"
 originalTitle: "元気にビシィッと！"
-description: "介绍待补充；暂以日文原名收录。"
+description: "人物博客"
 series: ["CHAOS;HEAD"]
 type: "小说"
 resourceStatus: ""

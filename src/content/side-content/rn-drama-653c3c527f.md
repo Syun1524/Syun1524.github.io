@@ -11,9 +11,9 @@ released: "2018-12-26"
 prerequisites: []
 chineseStatus: "待核实"
 links:
-  - label: "Youtube"
+  - label: "Youtube英字"
     url: "https://www.youtube.com/watch?v=FY5JaPFLz44"
-    kind: "中文资源"
+    kind: "其他资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/cd-sa.html"

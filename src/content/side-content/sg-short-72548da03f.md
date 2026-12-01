@@ -10,7 +10,11 @@ authors: []
 released: "2011-06-30"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "N.R.W. 日文原文整理"
+    url: "https://nrw.nobody.jp/sa/sgxim.html"
+    kind: "其他资源"
+    note: "如月千早与牧濑红莉栖的访谈原文整理。"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/novel-sg.html"

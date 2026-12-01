@@ -4,7 +4,7 @@ originalTitle: "CH_10years_after"
 description: "2018年林直孝撰写，据说不能当真"
 series: ["CHAOS;HEAD"]
 type: "小说"
-resourceStatus: ""
+resourceStatus: "有原版"
 cover: ""
 authors: ["林 直孝"]
 released: "2018-12-31"

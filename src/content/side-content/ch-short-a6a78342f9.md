@@ -1,7 +1,7 @@
 ---
 title: "现充Complex"
 originalTitle: "リア充こんぷれっくす"
-description: "介绍待补充；暂以日文原名收录。"
+description: "部分收录于CHLCC特典杂志混沌头Festival中"
 series: ["CHAOS;HEAD"]
 type: "小说"
 resourceStatus: "有原版"

@@ -20,6 +20,6 @@ const entries = await publishedSideContent();
   <div class="home-sections">
     <section class="wiki-section" aria-labelledby="categories-title"><h2 id="categories-title">衍生内容分类</h2><ul class="category-links">{sideContentTypes.map(type => <li><a href={`/side-content/?type=${encodeURIComponent(type)}`}>{type}</a><span>（{entries.filter(entry => entry.data.type === type).length}）</span></li>)}</ul><p><a href="/side-content/">全部衍生内容</a></p></section>
     <section id="recent" class="wiki-section" aria-labelledby="recent-title"><h2 id="recent-title">衍生目录最近更新</h2>{entries.length ? <ul class="recent-list">{entries.slice(0, 8).map(entry => <li><a href={sideContentUrl(entry.id)}>{entry.data.title}</a><span class="muted">{entry.data.type}{entry.data.spoiler ? ' · 含剧透' : ''}</span></li>)}</ul> : <p class="notice">衍生内容待补充。</p>}</section>
-    <section id="about" class="wiki-section" aria-labelledby="about-title"><h2 id="about-title">关于本站</h2><p>本站整理科学ADV系列作品与衍生内容，现有 {works.length} 个作品栏目、{entries.length} 项衍生记录，分类包括广播剧、小说、漫画、动画、舞台剧和公式书。</p><p>阅读指南及人物、术语资料见 <a href="/wiki/">资料文章</a>。</p></section>
+    <section id="about" class="wiki-section" aria-labelledby="about-title"><h2 id="about-title">关于本站</h2><p>本站整理科学ADV系列作品与衍生内容，现有 {works.length} 个作品栏目、{entries.length} 项衍生记录，分类包括广播剧、小说、漫画、动画、舞台剧和公式书。</p></section>
   </div>
 </Base>

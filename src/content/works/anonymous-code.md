@@ -1,7 +1,7 @@
 ---
 name: "ANONYMOUS;CODE"
 title: "匿名代码"
-description: "作品简介、版本说明与获取渠道待补充。"
+description: "开发一拖再拖的平庸作品"
 order: 8
 platforms: ["PS4","Switch","Steam"]
 languages: ["日语","汉语","英语"]
@@ -23,8 +23,4 @@ draft: false
 
 ## 版本说明与阅读建议
 
-待核对各版本、平台及阅读前置条件后填写。
-
-## 参考资料
-
-待补充实际使用的资料来源。
+待补充。

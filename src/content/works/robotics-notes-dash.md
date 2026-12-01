@@ -1,7 +1,7 @@
 ---
 name: "ROBOTICS;NOTES DaSH"
 title: "机器人笔记 DaSH"
-description: "fd质量冒充正统续作"
+description: "fd质量冒充正统续作，安本亨全责"
 order: 7
 parent: robotics-notes
 platforms: ["PS4","Switch","Steam"]

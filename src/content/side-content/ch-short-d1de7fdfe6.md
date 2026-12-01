@@ -1,7 +1,7 @@
 ---
-title: "ぼけなすナイトハルトの戯言"
+title: "呆茄子Neidhardt的戏言"
 originalTitle: "ぼけなすナイトハルトの戯言"
-description: "介绍待补充；暂以日文原名收录。"
+description: "人物博客"
 series: ["CHAOS;HEAD"]
 type: "小说"
 resourceStatus: ""

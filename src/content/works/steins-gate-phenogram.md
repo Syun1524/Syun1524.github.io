@@ -9,6 +9,7 @@ links:
   - label: "Steam"
     url: "https://store.steampowered.com/app/930910/STEINSGATE_Linear_Bounded_Phenogram/"
     kind: "购买"
+    note: "可用捆绑包大法白嫖入库"
   - label: "补丁发布页"
     url: "https://tieba.baidu.com/p/6588507206"
     kind: "补丁"
