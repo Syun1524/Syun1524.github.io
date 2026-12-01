@@ -4,7 +4,7 @@ originalTitle: "Steins;Gate 閉時曲線のエピグラフ ②"
 description: "广播剧漫画化"
 series: ["STEINS;GATE"]
 type: "漫画"
-resourceStatus: ""
+resourceStatus: "暂无资源"
 cover: ""
 authors: ["吉田 糺"]
 released: "2014-05-15"

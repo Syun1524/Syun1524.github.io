@@ -4,7 +4,7 @@ originalTitle: "LIVING ADV「STEINS;GATE」"
 description: ""
 series: ["STEINS;GATE"]
 type: "舞台剧"
-resourceStatus: ""
+resourceStatus: "有汉化"
 cover: ""
 authors: []
 scriptwriters: []

@@ -4,7 +4,7 @@ originalTitle: "エリンとChu☆Chu！"
 description: "介绍待补充；暂以日文原名收录。"
 series: ["CHAOS;HEAD"]
 type: "小说"
-resourceStatus: ""
+resourceStatus: "暂无资源"
 cover: ""
 authors: ["林 直孝"]
 released: "2010-08-13"

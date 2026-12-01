@@ -4,7 +4,7 @@ originalTitle: "Steins;Gate 史上最強のスライトフィーバー ②"
 description: "介绍待补充"
 series: ["STEINS;GATE"]
 type: "漫画"
-resourceStatus: ""
+resourceStatus: "暂无资源"
 cover: ""
 authors: ["森田 柚花"]
 released: "2012-09-26"

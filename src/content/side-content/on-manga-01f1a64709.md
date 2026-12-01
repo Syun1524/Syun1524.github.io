@@ -4,7 +4,7 @@ originalTitle: "Occultic;Nine ③"
 description: "介绍待补充；暂以日文原名收录。"
 series: ["OCCULTIC;NINE"]
 type: "漫画"
-resourceStatus: ""
+resourceStatus: "暂无资源"
 cover: ""
 authors: ["銃爺"]
 released: "2017-01-06"

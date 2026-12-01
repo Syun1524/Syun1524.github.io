@@ -4,7 +4,7 @@ originalTitle: "Steins;Gate ③"
 description: "主线漫画，一般"
 series: ["STEINS;GATE"]
 type: "漫画"
-resourceStatus: ""
+resourceStatus: "暂无资源"
 cover: ""
 authors: ["さらち よみ"]
 released: "2013-09-30"

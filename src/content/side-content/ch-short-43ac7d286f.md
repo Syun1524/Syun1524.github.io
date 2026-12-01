@@ -4,7 +4,7 @@ originalTitle: "Yua's Diary"
 description: "人物博客"
 series: ["CHAOS;HEAD"]
 type: "小说"
-resourceStatus: ""
+resourceStatus: "暂无资源"
 cover: ""
 authors: []
 released: "2008-12-11"

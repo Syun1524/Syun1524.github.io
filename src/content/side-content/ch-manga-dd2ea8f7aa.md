@@ -4,7 +4,7 @@ originalTitle: "Chaos;HEAd 公式アンソロジーコミック 妄想暴走編"
 description: "官方同人集"
 series: ["CHAOS;HEAD"]
 type: "漫画"
-resourceStatus: ""
+resourceStatus: "暂无资源"
 cover: ""
 authors: []
 released: "2009-03-23"

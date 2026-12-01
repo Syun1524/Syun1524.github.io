@@ -4,7 +4,7 @@ originalTitle: "結乃と七海のどうでもいい話"
 description: "介绍待补充；暂以日文原名收录。"
 series: ["CHAOS;HEAD"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "暂无资源"
 cover: ""
 scriptwriters: []
 released: "2009-12-29"

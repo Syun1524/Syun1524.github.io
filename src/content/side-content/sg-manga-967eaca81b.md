@@ -4,7 +4,7 @@ originalTitle: "Steins;Gate 無限遠点のアークライト"
 description: "广播剧漫画化"
 series: ["STEINS;GATE"]
 type: "漫画"
-resourceStatus: ""
+resourceStatus: "暂无资源"
 cover: ""
 authors: ["成家 慎一郎"]
 released: "2015-02-14"

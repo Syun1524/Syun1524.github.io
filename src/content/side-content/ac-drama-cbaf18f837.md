@@ -4,7 +4,7 @@ originalTitle: "新宿クレーターでの攻防の後で"
 description: "介绍待补充；暂以日文原名收录。"
 series: ["ANONYMOUS;CODE"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "暂无资源"
 cover: ""
 scriptwriters: []
 released: "2022-06-23"

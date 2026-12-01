@@ -4,7 +4,7 @@ originalTitle: "Chaos;Child ②"
 description: "介绍待补充；暂以日文原名收录。"
 series: ["CHAOS;CHILD"]
 type: "漫画"
-resourceStatus: ""
+resourceStatus: "暂无资源"
 cover: ""
 authors: ["レルシー"]
 released: "2017-01-27"

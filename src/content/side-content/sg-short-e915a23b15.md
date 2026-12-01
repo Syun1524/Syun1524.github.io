@@ -4,7 +4,7 @@ originalTitle: "未来人は2人いる？"
 description: "介绍待补充"
 series: ["STEINS;GATE"]
 type: "小说"
-resourceStatus: ""
+resourceStatus: "暂无资源"
 cover: ""
 authors: ["林 直孝"]
 released: "2009-10-25"

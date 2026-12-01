@@ -4,7 +4,7 @@ originalTitle: "Steins;Gate 永劫回帰のパンドラ①"
 description: "β小说漫画化，一卷坑"
 series: ["STEINS;GATE"]
 type: "漫画"
-resourceStatus: ""
+resourceStatus: "暂无资源"
 cover: ""
 authors: ["鳥飼 やすゆき"]
 released: "2015-02-14"

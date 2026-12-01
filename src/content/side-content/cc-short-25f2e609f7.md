@@ -4,7 +4,7 @@ originalTitle: "｢CHAOS;CHILD｣TVアニメ連動サイドストーリー カ�
 description: "介绍待补充；暂以日文原名收录。"
 series: ["CHAOS;CHILD"]
 type: "小说"
-resourceStatus: ""
+resourceStatus: "暂无资源"
 cover: ""
 authors: ["林 直孝"]
 released: "2017-01-12"

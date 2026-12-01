@@ -4,7 +4,7 @@ originalTitle: "安寧の調べは眠りを誘う"
 description: "介绍待补充；暂以日文原名收录。"
 series: ["CHAOS;CHILD"]
 type: "广播剧"
-resourceStatus: ""
+resourceStatus: "暂无资源"
 cover: ""
 scriptwriters: []
 released: "2017-03-29"

@@ -4,7 +4,7 @@ originalTitle: "Chaos;HEAd"
 description: "主线漫画"
 series: ["CHAOS;HEAD"]
 type: "漫画"
-resourceStatus: ""
+resourceStatus: "暂无资源"
 cover: ""
 authors: ["すみ兵"]
 released: "2009-04-27"
