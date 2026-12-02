@@ -26,6 +26,10 @@ npm run dev -- --background --host 127.0.0.1
 
 首次在其他电脑使用：安装符合 `package.json` 要求的 Node.js，然后运行 `npm ci`。
 
+## 访问统计
+
+全站公共布局 `src/layouts/Base.astro` 已接入 Cloudflare Web Analytics，正式构建包含统计脚本，本地开发预览不加载。部署后可在 Cloudflare 控制台的 Web Analytics 中查看 `syun1524.github.io` 的访问数据；数据可能延迟几分钟出现，浏览器拦截插件也可能造成漏计。历史访问不会补录。此接入不改变 GitHub Pages 托管或 DNS 设置，页面中的统计 token 是公开站点标识，不是 API 密钥。
+
 ## 录入作品与衍生内容
 
 ### 作品栏目
