@@ -4,13 +4,16 @@ originalTitle: "新宿クレーターでの攻防の後で"
 description: "介绍待补充；暂以日文原名收录。"
 series: ["ANONYMOUS;CODE"]
 type: "广播剧"
-resourceStatus: "暂无资源"
+resourceStatus: "有原版"
 cover: ""
 scriptwriters: []
 released: "2022-06-23"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "Youtube"
+    url: "https://www.youtube.com/watch?v=MDM468yu4_s"
+    kind: "其他资源"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/cd-sa.html"

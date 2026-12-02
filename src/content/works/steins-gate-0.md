@@ -10,6 +10,9 @@ links:
   - label: "Steam"
     url: "https://store.steampowered.com/app/825630/STEINSGATE_0/"
     kind: "购买"
+  - label: "B站闷骚鸵鸟"
+    url: "https://www.bilibili.com/video/BV1Bp411Z7vq/?spm_id_from=333.788.videopod.episodes&vd_source=b829e8f6862012900fb119bfc508e62f&p=19"
+    kind: "游戏实况"
 updated: "2026-11-24"
 draft: false
 ---

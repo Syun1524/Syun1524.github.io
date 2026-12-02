@@ -19,6 +19,9 @@ links:
   - label: "补丁Github下载"
     url: "https://github.com/kurikomoe/ChaosHeadNoahCHS_Helper/releases"
     kind: "补丁"
+  - label: "B站流木咲夜"
+    url: "https://www.bilibili.com/video/BV12v411s7PM/"
+    kind: "游戏实况"
 updated: "2026-11-26"
 draft: false
 ---

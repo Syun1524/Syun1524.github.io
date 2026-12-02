@@ -9,6 +9,9 @@ links:
   - label: "科a资源站"
     url: "https://drive.sci-adv.org/"
     kind: "其他"
+  - label: "B站闷骚鸵鸟"
+    url: "https://www.bilibili.com/video/BV1Bp411Z7vq/?spm_id_from=333.788.videopod.episodes&vd_source=b829e8f6862012900fb119bfc508e62f&p=60"
+    kind: "游戏实况"
 updated: "2026-11-26"
 draft: false
 ---

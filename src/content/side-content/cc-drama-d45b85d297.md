@@ -4,13 +4,16 @@ originalTitle: "Prologue-The day of the bigining-"
 description: "介绍待补充；暂以日文原名收录。"
 series: ["CHAOS;CHILD"]
 type: "广播剧"
-resourceStatus: "暂无资源"
+resourceStatus: "有汉化"
 cover: ""
 scriptwriters: []
 released: "2014-11-26"
 prerequisites: []
 chineseStatus: "待核实"
-links: []
+links:
+  - label: "B站熟肉"
+    url: "https://www.bilibili.com/video/BV1Vs411S7yj"
+    kind: "译者发布"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/cd-sa.html"

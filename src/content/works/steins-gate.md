@@ -12,6 +12,9 @@ links:
   - label: "补丁发布页"
     url: "https://tieba.baidu.com/p/5219199713"
     kind: "补丁"
+  - label: "B站闷骚鸵鸟"
+    url: "https://www.bilibili.com/video/BV1Bp411Z7vq/"
+    kind: "游戏实况"
 updated: "2026-11-24"
 draft: false
 ---

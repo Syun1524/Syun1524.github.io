@@ -4,7 +4,7 @@ originalTitle: "願い（黒世莉架編）"
 description: "介绍待补充；暂以日文原名收录。"
 series: ["CHAOS;CHILD"]
 type: "广播剧"
-resourceStatus: "暂无资源"
+resourceStatus: "有原版"
 cover: ""
 scriptwriters: []
 released: "2017-08-25"

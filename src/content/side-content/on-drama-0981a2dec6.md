@@ -4,7 +4,7 @@ originalTitle: "九ツ怪談（Site 07-09）"
 description: "介绍待补充；暂以日文原名收录。"
 series: ["OCCULTIC;NINE"]
 type: "广播剧"
-resourceStatus: "暂无资源"
+resourceStatus: "有原版"
 cover: ""
 scriptwriters: []
 released: "2017-04-01"

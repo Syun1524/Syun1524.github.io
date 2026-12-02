@@ -16,6 +16,9 @@ links:
   - label: "补丁Github下载"
     url: "https://github.com/fengberd/MagesTools/releases/tag/v1.1.1.0"
     kind: "补丁"
+  - label: "B站闷骚鸵鸟"
+    url: "https://www.bilibili.com/video/BV1Bp411Z7vq/?spm_id_from=333.788.videopod.episodes&vd_source=b829e8f6862012900fb119bfc508e62f&p=47"
+    kind: "游戏实况"
 updated: "2026-11-26"
 draft: false
 ---
