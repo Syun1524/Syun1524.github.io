@@ -14,7 +14,7 @@ npm run dev
 3. 打开终端显示的本地网址，通常为 http://localhost:4321 。保持终端运行；按 Ctrl+C 停止普通前台服务器。
 4. 作品页编辑 `src/content/works/`；衍生记录写入 `src/content/side-content/`。辅助资料文章仍在 `src/content/wiki/`。保存后查看网页。
 
-本次搭建已启动后台服务器，当前可访问 http://127.0.0.1:4321/ ，无需再重复启动。可在网站文件夹的终端管理：
+可在网站文件夹的终端管理：
 
 ```powershell
 npm run astro -- dev status
@@ -28,7 +28,7 @@ npm run dev -- --background --host 127.0.0.1
 
 ## 访问统计
 
-全站公共布局 `src/layouts/Base.astro` 已接入 Cloudflare Web Analytics，正式构建包含统计脚本，本地开发预览不加载。部署后可在 Cloudflare 控制台的 Web Analytics 中查看 `syun1524.github.io` 的访问数据；数据可能延迟几分钟出现，浏览器拦截插件也可能造成漏计。历史访问不会补录。此接入不改变 GitHub Pages 托管或 DNS 设置，页面中的统计 token 是公开站点标识，不是 API 密钥。
+全站公共布局 `src/layouts/Base.astro` 已接入 Cloudflare Web Analytics，正式构建包含统计脚本，本地开发预览不加载。部署后可在 Cloudflare 控制台的 Web Analytics 中查看 `syun1524.github.io` 的访问数据；数据可能延迟几分钟出现，浏览器拦截插件也可能造成漏计。历史访问不会补录。
 
 ## 录入作品与衍生内容
 
@@ -47,11 +47,11 @@ npm run dev -- --background --host 127.0.0.1
 | `links` | 官网、商店、补丁、攻略等链接，结构见下文 |
 | `updated` / `draft` | YYYY-MM-DD 更新日期 / 是否隐藏，模板默认隐藏 |
 
-作品正文用于简介、版本说明与阅读建议。顶层按 CHAOS;HEAD、STEINS;GATE、ROBOTICS;NOTES、CHAOS;CHILD、OCCULTIC;NINE、ANONYMOUS;CODE 排列六个主作品。STEINS;GATE 0 和 ROBOTICS;NOTES DaSH 的原页面与网址保留，但不再进入顶层导航。空平台、语言和获取链接明确显示待补充。
+作品正文用于简介、版本说明与阅读建议。顶层按 CHAOS;HEAD、STEINS;GATE、ROBOTICS;NOTES、CHAOS;CHILD、OCCULTIC;NINE、ANONYMOUS;CODE 排列六个主作品。STEINS;GATE 0 和 ROBOTICS;NOTES DaSH 的原页面与网址保留，但不再进入顶层导航。
 
 ### 游戏发行列表
 
-`/games/` 是独立的全系列游戏列表，与非游戏衍生目录分开。编辑 `src/content/games.json`：每个游戏或有独立内容的加强版一项，不为同一游戏的每个平台重复建项。当前收录 17 项，包括 STEINS;GATE ELITE（2018-09-20）和 STEINS;GATE RE:BOOT（2026-08-20），日期依据各自官网。
+`/games/` 是独立的全系列游戏列表，与非游戏衍生目录分开。编辑 `src/content/games.json`：当前收录 17 项，包括 STEINS;GATE ELITE（2018-09-20）和 STEINS;GATE RE:BOOT（2026-08-20），日期依据各自官网。
 
 | 字段 | 用途 |
 | --- | --- |
@@ -64,7 +64,7 @@ npm run dev -- --background --host 127.0.0.1
 | `source` | 核实首发日期的 HTTP(S) 来源链接，仅供维护，不在网页显示 |
 | `draft` | 可省略；true 时不进入列表 |
 
-列表显示首发日期和所属主作品，所有游戏标题均链接各自的 `/works/<id>/` 页面。17 项游戏均有独立页面，原有页面与网址保留。新增游戏时，同时在 `src/content/works/` 创建同 ID 的 Markdown 并设为 `draft: false`；非主作品填写 `parent`，以保留六个主作品的顶层导航。缺少已公开的对应页面会报错，避免生成无效标题链接。游戏简介、平台、语言和网络资源在对应 Markdown 中填写。新增记录需查证日期；不要照搬参考站的简介、图片或获取链接。OCCULTIC;NINE 采用游戏官网确认的游戏发售日期 2017-11-09，而非动画开播日期。
+列表显示首发日期和所属主作品，所有游戏标题均链接各自的 `/works/<id>/` 页面。17 项游戏均有独立页面，原有页面与网址保留。新增游戏时，同时在 `src/content/works/` 创建同 ID 的 Markdown 并设为 `draft: false`；非主作品填写 `parent`，以保留六个主作品的顶层导航。缺少已公开的对应页面会报错，避免生成无效标题链接。游戏简介、平台、语言和网络资源在对应 Markdown 中填写。
 
 ### 衍生目录（Side Content）
 
@@ -111,7 +111,7 @@ links:
     note: "注明平台、语言、适用版本或访问限制"
 ```
 
-`kind` 的基础分类为：官方信息、购买、补丁、攻略、游戏实况、授权阅读/收听、译者发布、其他。B站等平台的游戏游玩视频使用“游戏实况”；以攻略教学为主的视频使用“攻略”。衍生条目的 `links` 还可使用“其他资源”和“中文资源”；中文译本链接可归为“中文资源”。游戏链接和 `sources` 仍使用基础分类。网址必须为 HTTP(S)。网络资源以正规商店、官方发布或获授权资源为主；“有民间译本”不等于获授权，不要直接搬运参考站的下载链接。衍生条目的事实依据填写 `sources`，不要混入 `links`；可在 `note` 中注明页码、期号等。不显示来源只是页面展示调整，不代表来源保密。
+`kind` 的基础分类为：官方信息、购买、补丁、攻略、游戏实况、授权阅读/收听、译者发布、其他。B站等平台的游戏游玩视频使用“游戏实况”；以攻略教学为主的视频使用“攻略”。衍生条目的 `links` 还可使用“其他资源”和“中文资源”；中文译本链接可归为“中文资源”。游戏链接和 `sources` 仍使用基础分类。衍生条目的事实依据填写 `sources`，不要混入 `links`；可在 `note` 中注明页码、期号等。不显示来源只是页面展示调整，不代表来源保密。
 
 ## 辅助资料文章
 
