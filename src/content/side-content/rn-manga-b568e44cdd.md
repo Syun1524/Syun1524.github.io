@@ -1,5 +1,5 @@
 ---
-title: "Magicube四格 ROBOTICS;NOTES ①"
+title: "Magi-cu四格 ROBOTICS;NOTES ①"
 originalTitle: "マジキュー4コマ ROBOTICS;NOTES ①"
 description: "官方同人四格漫画合集，只出了这一卷"
 series: ["ROBOTICS;NOTES"]
