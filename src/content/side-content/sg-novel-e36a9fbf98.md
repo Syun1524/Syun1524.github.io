@@ -11,12 +11,15 @@ released: "2012-05-01"
 prerequisites: []
 chineseStatus: "待核实"
 links:
+  - label: "科a图书馆页面"
+    url: "https://lib.sci-adv.org/archives/c353b384/"
+    kind: "中文资源"
   - label: "铃羽篇-渊源时流的悲怆"
     url: "https://www.bilibili.com/opus/957397082975502336"
-    kind: "中文资源"
+    kind: "译者发布"
   - label: "六分仪的习语前篇：红莉栖篇"
     url: "https://www.bilibili.com/opus/967836520457175061"
-    kind: "中文资源"
+    kind: "译者发布"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/novel-sg.html"

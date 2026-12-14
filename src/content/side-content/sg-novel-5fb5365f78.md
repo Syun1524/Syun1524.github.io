@@ -11,13 +11,15 @@ released: "2012-06-01"
 prerequisites: []
 chineseStatus: "待核实"
 links:
+  - label: "科a图书馆页面"
+    url: "https://lib.sci-adv.org/archives/c353b384/#%E8%8F%B2%E8%8E%89%E4%B8%9D%E7%AF%87%E6%AD%AA%E6%9B%B2%E8%99%9A%E5%83%8F%E7%9A%84%E5%A4%8D%E5%90%88%E4%BD%93reverse"
+    kind: "中文资源"
   - label: "萌郁篇-阴阳双月的Pistis"
     url: "https://tieba.baidu.com/p/10325845491"
-    kind: "中文资源"
-
+    kind: "译者发布"
   - label: "菲莉丝篇"
     url: "https://tieba.baidu.com/p/4981653342"
-    kind: "中文资源"
+    kind: "译者发布"
 sources:
   - label: "N.R.W. 衍生内容目录"
     url: "https://nrw.nobody.jp/sa/novel-sg.html"

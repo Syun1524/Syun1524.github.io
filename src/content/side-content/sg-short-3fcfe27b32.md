@@ -1,6 +1,6 @@
 ---
-title: "STEINS;GATE 反物质委员会（试读）"
-originalTitle: "STEINS;GATE The Committee of antimatter（試し読み）"
+title: "STEINS;GATE 反物质委员会"
+originalTitle: "STEINS;GATE The Committee of antimatter"
 description: "原计划sg线官方后续，取消发售"
 series: ["STEINS;GATE"]
 type: "小说"

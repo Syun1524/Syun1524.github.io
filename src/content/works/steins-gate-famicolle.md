@@ -4,9 +4,11 @@ title: "ファミコレADV シュタインズゲート"
 description: "红白机版，本篇故事框架的不同演绎"
 parent: steins-gate
 platforms: ["Famicolle","Switch"]
-languages: ["日语","英语"]
-links: []
-
+languages: ["日语","英语","汉语"]
+links: 
+  - label: "贴吧汉化发布"
+    url: "https://tieba.baidu.com/p/11211624911"
+    kind: "译者发布"
 updated: "2026-11-26"
 draft: false
 ---

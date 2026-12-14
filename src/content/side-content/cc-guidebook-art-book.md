@@ -23,4 +23,4 @@ draft: false
 - 出版方：PQube
 - 发行渠道：Rice Digital
 - 页数：128页
-- 随《CHAOS;CHILD》Gigalomaniac Edition 附赠。
+- 随 CHAOS;CHILD Gigalomaniac Edition （欧美版）附赠。
