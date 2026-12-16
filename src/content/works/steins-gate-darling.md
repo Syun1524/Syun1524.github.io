@@ -3,7 +3,7 @@ name: "STEINS;GATE 比翼恋理のだーりん"
 title: "比翼恋理的爱人"
 description: "发糖fan disc"
 parent: steins-gate
-platforms: ["Xbox 360","PSP","PS3","PSV","Steam"]
+platforms: ["Xbox 360","PSP","PS3","PSV","Steam","Switch"]
 languages: ["日语","汉语","英语"]
 links:
   - label: "Steam"

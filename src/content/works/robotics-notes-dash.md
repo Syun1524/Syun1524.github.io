@@ -16,6 +16,9 @@ links:
   - label: "补丁Github下载"
     url: "https://github.com/Syun1524/RND_Chinese/releases"
     kind: "补丁"
+  - label: "B站流木咲夜"
+    url: "https://www.bilibili.com/video/BV1Dg19zNEeD/"
+    kind: "游戏实况"
 updated: "2026-11-24"
 draft: false
 ---

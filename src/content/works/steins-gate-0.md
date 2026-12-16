@@ -4,7 +4,7 @@ title: "命运石之门 0"
 description: "β线的衍生作品"
 order: 6
 parent: steins-gate
-platforms: ["PS3","PS4","PSV","DMM","Xbox One","Steam"]
+platforms: ["PS3","PS4","PSV","DMM","Xbox One","Steam","Switch"]
 languages: ["日语","汉语","英语"]
 links:
   - label: "Steam"

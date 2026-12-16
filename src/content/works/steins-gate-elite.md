@@ -3,8 +3,8 @@ name: "STEINS;GATE ELITE"
 title: "命运石之门：精英"
 description: "动画素材重制冷饭，删减剧情，价格贵，不推荐"
 parent: steins-gate
-platforms: []
-languages: []
+platforms: ["PS4","Switch","Steam"]
+languages: ["日语","汉语","英语"]
 links:
   - label: "Steam"
     url: "https://store.steampowered.com/app/819030/STEINSGATE_ELITE/"

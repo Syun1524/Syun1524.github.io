@@ -6,16 +6,16 @@ parent: chaos-head
 platforms: ["Xbox 360","PSP","PS3","PSV","Switch","impacto"]
 languages: ["日语","汉语"]
 links:
-  - label: "impacto引擎PC移植版发布"
+  - label: "impacto引擎PC移植汉化贴吧发布"
     url: "https://tieba.baidu.com/p/11280952073"
     kind: "补丁"
   - label: "Github下载"
     url: "https://github.com/Syun1524/CHLCC_PS3_Chinese/releases"
     kind: "补丁"
-  - label: "百影虱子贴吧发布页"
+  - label: "百影虱子renpy移植贴吧发布页"
     url: "https://tieba.baidu.com/p/5666071207"
     kind: "译者发布"
-  - label: "Eight_tide贴吧发布页"
+  - label: "PS3版汉化贴吧发布页"
     url: "https://tieba.baidu.com/p/11159018589"
     kind: "补丁"
 updated: "2026-11-26"
